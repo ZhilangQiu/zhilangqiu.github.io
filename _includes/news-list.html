@@ -1,0 +1,10 @@
+{% comment %} News list. Pass `limit` to show only the newest N items. {% endcomment %}
+{% assign items = site.data.news | sort: "date" | reverse %}
+<ul class="news-list">
+  {% for n in items limit: include.limit | default: 1000 %}
+  <li class="news">
+    <span class="news__date">{{ n.date | date: "%b %Y" }}</span>
+    <span class="news__text">{{ n.text }}</span>
+  </li>
+  {% endfor %}
+</ul>

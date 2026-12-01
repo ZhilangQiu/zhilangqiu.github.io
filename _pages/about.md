@@ -38,6 +38,11 @@ This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue p
   <a class="btn-pill" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 </p>
 
+## News
+
+{% include news-list.html limit=4 %}
+<p class="more-link"><a href="{{ base_path }}/news/">All news &rarr;</a></p>
+
 ## Research Trajectory
 
 <div class="arc">
@@ -60,6 +65,8 @@ This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue p
     <p>Alongside it: DTI-ALPS studies of glymphatic function across neuropsychiatric disorders, ³¹P magnetization transfer MRSI for cerebral energy metabolism, and ¹H-MRSI building on the SPICE framework.</p>
   </div>
 </div>
+
+<p class="more-link"><a href="{{ base_path }}/research/">More on the Research page &rarr;</a></p>
 
 ## Experience &amp; Education
 
@@ -92,7 +99,7 @@ This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue p
 <ul class="pub-list">
   {% for post in pubs limit: 5 %}{% include pub-entry.html %}{% endfor %}
 </ul>
-<p><a href="{{ base_path }}/publications/">All publications &rarr;</a></p>
+<p class="more-link"><a href="{{ base_path }}/publications/">All publications &rarr;</a></p>
 
 ## Academic Footprint
 
