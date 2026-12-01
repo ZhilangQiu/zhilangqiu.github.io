@@ -9,35 +9,39 @@ author_profile: true
 
 <div class="focus">
   <div class="focus__label">Overall theme</div>
-  <p class="focus__text">I develop encoding-efficient MRI acquisition and reconstruction that make subtle brain physiology measurable in patients, beginning with tissue&ndash;CSF water exchange as a window on glymphatic function.</p>
+  <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-The thread through my work is what I encode: first space (Wave-CAIPI), then tissue parameters (multidimensional MR fingerprinting), and now physiology. Long term, I aim to combine glymphatic and metabolic imaging with neuromodulation to study Alzheimer's disease and schizophrenia.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Markers like this are indirect and their specificity is debated, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
 
 <section class="topic topic--text">
   <div class="topic__body">
-    <div class="card__kicker">Current &middot; McLean Hospital / Harvard Medical School</div>
-    <h2 class="topic__title">Tissue&ndash;CSF water exchange</h2>
-    <p>I am combining efficient spiral and non-Cartesian spatial encoding, k-t sampling, and subspace reconstruction to capture tissue and CSF signals together, with the goal of measuring the rate of water exchange between brain tissue and CSF, a physiological marker of glymphatic function. This work is in development.</p>
+    <div class="card__kicker">1 &middot; Entry point &middot; McLean Hospital / Harvard Medical School</div>
+    <h2 class="topic__title">Glymphatic imaging with an existing marker</h2>
+    <p>Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we characterize glymphatic dysfunction and its age-related trajectories across schizophrenia, bipolar disorder, and depression. DTI-ALPS is an established but indirect marker, and its specificity is debated; this motivates the next step.</p>
+    <p class="topic__links">Status: manuscript under revision. Related: <a href="{{ base_path }}/talks/2026-ismrm-glymphatic-dti-alps">ISMRM 2026 Power Pitch</a> (Second Place, MR in Psychiatry Study Group Award)</p>
   </div>
 </section>
 
 <section class="topic topic--text">
   <div class="topic__body">
-    <div class="card__kicker">Current &middot; McLean Hospital / Harvard Medical School</div>
-    <h2 class="topic__title">Glymphatic function across neuropsychiatric disorders</h2>
-    <p>Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we characterize glymphatic dysfunction and its age-related trajectories across schizophrenia, bipolar disorder, and depression.</p>
-    <p class="topic__links">Related: <a href="{{ base_path }}/talks/2026-ismrm-glymphatic-dti-alps">ISMRM 2026 Power Pitch</a> (Second Place, MR in Psychiatry Study Group Award)</p>
+    <div class="card__kicker">2 &middot; In development &middot; McLean Hospital / Harvard Medical School</div>
+    <h2 class="topic__title">A more specific measurement: tissue&ndash;CSF water exchange</h2>
+    <p>I am developing a pulse sequence and reconstruction approach that captures tissue and CSF signals together, combining efficient spiral / non-Cartesian spatial encoding, k-t sampling, and subspace reconstruction, to measure the rate of water exchange between brain tissue and CSF more directly than existing markers.</p>
   </div>
 </section>
 
 <section class="topic topic--text">
   <div class="topic__body">
-    <div class="card__kicker">Current &middot; McLean Hospital / Harvard Medical School</div>
-    <h2 class="topic__title">Metabolic imaging with MR spectroscopic imaging</h2>
-    <p>³¹P magnetization transfer MRSI to assess cerebral energy metabolism and metabolic exchange, and ¹H-MRSI building on the SPICE framework, with the aim of pairing metabolic and glymphatic measurements in the same patients.</p>
+    <div class="card__kicker">3 &middot; Long-term goal</div>
+    <h2 class="topic__title">Does an intervention act on this process?</h2>
+    <p>With a direct exchange measurement in hand, the aim is to test whether neurostimulation changes tissue&ndash;CSF water exchange in patients, with ¹H-MRSI (building on the SPICE framework) as a complementary readout.</p>
   </div>
 </section>
+
+<h2 class="foundation__title">Technical foundation</h2>
+
+<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging, which is what measuring water exchange accurately requires.</p>
 
 <section class="topic">
   <figure class="topic__media">

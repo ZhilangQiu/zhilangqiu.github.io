@@ -16,18 +16,20 @@ Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-F
 
 <div class="focus">
   <div class="focus__label">Research focus</div>
-  <p class="focus__text">I develop encoding-efficient MRI acquisition and reconstruction that make subtle brain physiology measurable in patients, beginning with tissue&ndash;CSF water exchange as a window on glymphatic function.</p>
+  <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue parameters (multidimensional MR fingerprinting, CWRU), and now physiology (McLean Hospital / Harvard Medical School). Long term, I aim to combine glymphatic and metabolic (¹H-MRSI) imaging with neuromodulation to study Alzheimer's disease and schizophrenia.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Markers like this are indirect and their specificity is debated, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+
+During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging, which is what measuring water exchange accurately requires.
 
 <div class="tag-row">
-  <span class="tag">Wave-CAIPI &amp; Parallel Imaging</span>
-  <span class="tag">MR Fingerprinting</span>
-  <span class="tag">Subspace Reconstruction</span>
+  <span class="tag">Pulse Sequence Design</span>
+  <span class="tag">Image Reconstruction</span>
   <span class="tag">Tissue&ndash;CSF Water Exchange</span>
-  <span class="tag">Glymphatic MRI</span>
-  <span class="tag">MR Spectroscopic Imaging</span>
+  <span class="tag">Glymphatic Imaging</span>
+  <span class="tag">Non-Cartesian &amp; Subspace Methods</span>
+  <span class="tag">Quantitative MRI</span>
 </div>
 
 <p class="link-row">
@@ -43,30 +45,27 @@ This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue p
 {% include news-list.html limit=4 %}
 <p class="more-link"><a href="{{ base_path }}/news/">All news &rarr;</a></p>
 
-## Research Trajectory
+## Research
 
 <div class="arc">
   <div class="card arc__step">
-    <div class="card__kicker">1 &middot; Space &middot; PhD, SIAT</div>
-    <h3 class="card__title">Spatial encoding efficiency: Wave-CAIPI</h3>
-    <p>Gradient encoding is fast compared with encoding by repeated RF excitations. Wave-CAIPI exploits this by adding sinusoidal gradients during readout and pairing them with multi-channel receive arrays, spreading aliasing so that parallel imaging stays well conditioned at high acceleration.</p>
-    <p>I worked on wave-gradient parameter optimization, wave encoding with virtual conjugate coils, aliasing-free reduced field-of-view imaging, and wave-encoded bSSFP, with applications such as high-resolution vessel wall imaging.</p>
-  </div>
-  <div class="card arc__step">
-    <div class="card__kicker">2 &middot; Tissue parameters &middot; Postdoc, CWRU</div>
-    <h3 class="card__title">Multidimensional MR fingerprinting</h3>
-    <p>Building on efficient spiral spatial encoding, I moved the encoding effort into the temporal dimension: multidimensional MRF to estimate T1, T2, and diffusion jointly from a single acquisition.</p>
-    <p>Key pieces were explicit modeling of motion-induced phase errors in the MRF signal model and self-calibrated subspace reconstruction for heavily undersampled data. A longer-term motivation is joint relaxation&ndash;diffusion quantification for diffusion microstructure imaging.</p>
+    <div class="card__kicker">1 &middot; Entry point</div>
+    <h3 class="card__title">Glymphatic imaging with an existing marker</h3>
+    <p>DTI-ALPS applied across schizophrenia, bipolar disorder, and depression to characterize glymphatic dysfunction and its age-related trajectories. Manuscript under revision; ISMRM 2026 MR in Psychiatry Study Group Award (second place).</p>
   </div>
   <div class="card arc__step arc__step--now">
-    <div class="card__kicker">3 &middot; Physiology &middot; Now, McLean / HMS</div>
-    <h3 class="card__title">Tissue&ndash;CSF exchange, glymphatic and metabolic imaging</h3>
-    <p>I am now combining efficient spiral and non-Cartesian spatial encoding, k-t sampling, and subspace reconstruction to capture tissue and CSF signals together and measure tissue&ndash;CSF water exchange, a physiological marker of glymphatic function. This work is in development.</p>
-    <p>Alongside it: DTI-ALPS studies of glymphatic function across neuropsychiatric disorders, ³¹P magnetization transfer MRSI for cerebral energy metabolism, and ¹H-MRSI building on the SPICE framework.</p>
+    <div class="card__kicker">2 &middot; In development</div>
+    <h3 class="card__title">A more specific measurement: tissue&ndash;CSF water exchange</h3>
+    <p>Existing markers are indirect. I am developing an acquisition and reconstruction approach, combining efficient non-Cartesian encoding, k-t sampling, and subspace reconstruction, that captures tissue and CSF signals together to measure their water exchange more directly.</p>
+  </div>
+  <div class="card arc__step">
+    <div class="card__kicker">3 &middot; Long-term goal</div>
+    <h3 class="card__title">Does an intervention act on this process?</h3>
+    <p>Use the exchange measurement to test whether neurostimulation changes tissue&ndash;CSF water exchange in patients, with ¹H-MRSI as a complementary readout.</p>
   </div>
 </div>
 
-<p class="more-link"><a href="{{ base_path }}/research/">More on the Research page &rarr;</a></p>
+<p class="more-link">Technical foundation: Wave-CAIPI (PhD) and multidimensional MR fingerprinting (postdoc, CWRU). <a href="{{ base_path }}/research/">More on the Research page &rarr;</a></p>
 
 ## Experience &amp; Education
 
