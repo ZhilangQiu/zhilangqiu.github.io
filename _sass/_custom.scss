@@ -581,3 +581,57 @@ ul.dotmap__legend {
   color: $muted;
   margin-top: 0.3em;
 }
+
+/* ---------- Research focus statement ---------- */
+
+.focus {
+  margin: 1.4em 0 1.2em;
+  padding: 1.1rem 1.3rem 1.15rem;
+  background: #fff;
+  border: 1px solid $line;
+  border-left: 4px solid $accent;
+  border-radius: 10px;
+}
+
+.focus__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $accent;
+  margin-bottom: 0.35em;
+}
+
+.page__content p.focus__text,
+p.focus__text {
+  margin: 0;
+  font-family: $font-serif;
+  font-size: 1.22rem;
+  line-height: 1.5;
+  font-weight: 500;
+  color: $ink;
+}
+
+.cv-focus {
+  font-family: $font-serif;
+  font-size: 1.1rem;
+  line-height: 1.55;
+  color: $ink;
+}
+
+/* ---------- Research trajectory (home) ---------- */
+
+.arc {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin: 0.5em 0 1em;
+  counter-reset: arc;
+}
+
+@media (min-width: 64em) {
+  .arc { grid-template-columns: repeat(3, 1fr); }
+}
+
+.arc__step { border-top-color: #9fb3e0; }
+.arc__step--now { border-top-color: $accent; box-shadow: 0 4px 14px rgba(31, 79, 191, 0.08); }

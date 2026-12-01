@@ -11,18 +11,23 @@ redirect_from:
 {% include base_path %}
 
 <p class="page__lead">
-Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-Field Imaging and Translational Neuroscience and the Advanced MRI/MRS Core at McLean Hospital / Harvard Medical School. Trained in biomedical engineering and magnetic resonance imaging, he develops advanced MRI and MR spectroscopy techniques to probe brain biology, physiology, structure, and function with high precision.
+Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-Field Imaging and Translational Neuroscience and the Advanced MRI/MRS Core at McLean Hospital / Harvard Medical School.
 </p>
 
-His work focuses on pushing the limits of scan efficiency, sensitivity, and specificity through new modeling approaches, encoding strategies, and reconstruction methods. He applies these methodological innovations to the study of neuropsychiatric disorders, including Alzheimer's disease, schizophrenia, and depression, aiming to uncover hidden neurobiological processes that contribute to disease mechanisms, developmental trajectories, biomarker discovery, and treatment response.
+<div class="focus">
+  <div class="focus__label">Research focus</div>
+  <p class="focus__text">I develop encoding-efficient MRI acquisition and reconstruction that make subtle brain physiology measurable in patients, beginning with tissue&ndash;CSF water exchange as a window on glymphatic function.</p>
+</div>
+
+This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue parameters (multidimensional MR fingerprinting, CWRU), and now physiology (McLean Hospital / Harvard Medical School). Long term, I aim to combine glymphatic and metabolic (¹H-MRSI) imaging with neuromodulation to study Alzheimer's disease and schizophrenia.
 
 <div class="tag-row">
-  <span class="tag">Glymphatic MRI</span>
-  <span class="tag">³¹P MRSI</span>
-  <span class="tag">MR Fingerprinting</span>
   <span class="tag">Wave-CAIPI &amp; Parallel Imaging</span>
-  <span class="tag">Quantitative &amp; Diffusion MRI</span>
-  <span class="tag">Neuropsychiatric Disorders</span>
+  <span class="tag">MR Fingerprinting</span>
+  <span class="tag">Subspace Reconstruction</span>
+  <span class="tag">Tissue&ndash;CSF Water Exchange</span>
+  <span class="tag">Glymphatic MRI</span>
+  <span class="tag">MR Spectroscopic Imaging</span>
 </div>
 
 <p class="link-row">
@@ -33,36 +38,26 @@ His work focuses on pushing the limits of scan efficiency, sensitivity, and spec
   <a class="btn-pill" href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 </p>
 
-## Current Research
+## Research Trajectory
 
-<div class="cards">
-  <div class="card">
-    <div class="card__kicker">Direction 1</div>
-    <h3 class="card__title">Glymphatic MRI for noninvasive measurement of glymphatic function in neuropsychiatric disorders</h3>
-    <p>Developing advanced MRI techniques to noninvasively probe the glymphatic system and its role in brain physiology and pathology. By leveraging innovative acquisition strategies, quantitative modeling, and robust reconstruction methods, I aim to improve sensitivity and specificity for imaging fluid transport and clearance pathways in the brain.</p>
-    <p>This work seeks to push the limits of scan efficiency and quantitative accuracy, enabling reliable characterization of glymphatic function in vivo, with application to neuropsychiatric and neurodegenerative disorders: disease mechanisms, progression, and treatment response.</p>
+<div class="arc">
+  <div class="card arc__step">
+    <div class="card__kicker">1 &middot; Space &middot; PhD, SIAT</div>
+    <h3 class="card__title">Spatial encoding efficiency: Wave-CAIPI</h3>
+    <p>Gradient encoding is fast compared with encoding by repeated RF excitations. Wave-CAIPI exploits this by adding sinusoidal gradients during readout and pairing them with multi-channel receive arrays, spreading aliasing so that parallel imaging stays well conditioned at high acceleration.</p>
+    <p>I worked on wave-gradient parameter optimization, wave encoding with virtual conjugate coils, aliasing-free reduced field-of-view imaging, and wave-encoded bSSFP, with applications such as high-resolution vessel wall imaging.</p>
   </div>
-  <div class="card">
-    <div class="card__kicker">Direction 2</div>
-    <h3 class="card__title">³¹P magnetization transfer MR spectroscopic imaging for cerebral energy metabolism</h3>
-    <p>Developing advanced ³¹P MR spectroscopic imaging (MRSI) techniques to noninvasively assess cerebral energy metabolism and associated metabolic exchange processes. By integrating magnetization transfer strategies with optimized acquisition, modeling, and reconstruction methods, I aim to improve sensitivity, spatial resolution, and quantitative accuracy in multinuclear MR spectroscopy.</p>
+  <div class="card arc__step">
+    <div class="card__kicker">2 &middot; Tissue parameters &middot; Postdoc, CWRU</div>
+    <h3 class="card__title">Multidimensional MR fingerprinting</h3>
+    <p>Building on efficient spiral spatial encoding, I moved the encoding effort into the temporal dimension: multidimensional MRF to estimate T1, T2, and diffusion jointly from a single acquisition.</p>
+    <p>Key pieces were explicit modeling of motion-induced phase errors in the MRF signal model and self-calibrated subspace reconstruction for heavily undersampled data. A longer-term motivation is joint relaxation&ndash;diffusion quantification for diffusion microstructure imaging.</p>
   </div>
-</div>
-
-## Previous Research
-
-<div class="cards">
-  <div class="card">
-    <div class="card__kicker">SIAT, Chinese Academy of Sciences</div>
-    <h3 class="card__title">Advanced acquisition and reconstruction for fast 3D parallel MRI</h3>
-    <p>Fast, high-resolution 3D imaging without compromising image quality, centered on integrating wave encoding with parallel imaging and new reconstruction frameworks to improve conditioning under highly undersampled acquisitions.</p>
-    <p>Contributions include multiple wave-encoded imaging techniques (Wave-CAIPI-based methods, wave encoding with virtual conjugate coils, and aliasing-free reduced field-of-view parallel imaging) spanning Cartesian and non-Cartesian schemes, with theoretical modeling, parameter optimization, and practical implementation.</p>
-  </div>
-  <div class="card">
-    <div class="card__kicker">Case Western Reserve University</div>
-    <h3 class="card__title">Multidimensional MR fingerprinting for simultaneous relaxation and diffusion quantification</h3>
-    <p>Integrating diffusion encoding into the MRF framework to jointly estimate T1, T2, and diffusion in a single acquisition. Rather than suppressing motion-induced phase errors in SSFP-based diffusion with hardware-intensive or SNR-costly strategies, I model them explicitly within the MRF signal model.</p>
-    <p>In parallel, I developed self-calibrated subspace reconstruction combining low-rank modeling, matrix completion, and incoherent sampling to handle severe undersampling while capturing phase variations.</p>
+  <div class="card arc__step arc__step--now">
+    <div class="card__kicker">3 &middot; Physiology &middot; Now, McLean / HMS</div>
+    <h3 class="card__title">Tissue&ndash;CSF exchange, glymphatic and metabolic imaging</h3>
+    <p>I am now combining efficient spiral and non-Cartesian spatial encoding, k-t sampling, and subspace reconstruction to capture tissue and CSF signals together and measure tissue&ndash;CSF water exchange, a physiological marker of glymphatic function. This work is in development.</p>
+    <p>Alongside it: DTI-ALPS studies of glymphatic function across neuropsychiatric disorders, ³¹P magnetization transfer MRSI for cerebral energy metabolism, and ¹H-MRSI building on the SPICE framework.</p>
   </div>
 </div>
 

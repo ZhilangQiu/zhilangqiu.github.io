@@ -11,6 +11,12 @@ redirect_from:
 
 <div class="cv" markdown="1">
 
+Research Focus
+======
+<p class="cv-focus">I develop encoding-efficient MRI acquisition and reconstruction that make subtle brain physiology measurable in patients, beginning with tissue&ndash;CSF water exchange as a window on glymphatic function.</p>
+
+This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue parameters (multidimensional MR fingerprinting, CWRU), and now physiology (McLean Hospital / Harvard Medical School). Long term, I aim to combine glymphatic and metabolic (¹H-MRSI) imaging with neuromodulation to study Alzheimer's disease and schizophrenia.
+
 Education
 ======
 * **Doctor of Philosophy** <span class="cv-date">09/2015 – 06/2021</span>
