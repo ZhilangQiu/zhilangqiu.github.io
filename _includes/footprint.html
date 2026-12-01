@@ -1,0 +1,24 @@
+{% comment %}
+  Dot-matrix world map. Places come from _data/footprint.yml.
+  Pin position uses the same equirectangular bounds as
+  scripts/footprint-dots.mjs: lon -180..180, lat 80..-58.
+{% endcomment %}
+<div class="dotmap">
+  {% include footprint-dots.svg %}
+  <div class="dotmap__pins" role="list" aria-label="Places">
+    {% for p in site.data.footprint %}
+      {% assign x = p.lon | plus: 180.0 | divided_by: 3.6 %}
+      {% assign y = 80.0 | minus: p.lat | divided_by: 1.38 %}
+      {% assign edge = "" %}{% if x < 38 %}{% assign edge = " dotmap__pin--tip-left" %}{% elsif x > 62 %}{% assign edge = " dotmap__pin--tip-right" %}{% endif %}
+      <button type="button" role="listitem" class="dotmap__pin dotmap__pin--{{ p.kind }}{{ edge }}"
+        style="left: calc({{ x }}% + {{ p.dx | default: 0 }}px); top: calc({{ y }}% + {{ p.dy | default: 0 }}px);"
+        aria-label="{{ p.label | escape }}" data-label="{{ p.label | escape }}"></button>
+    {% endfor %}
+  </div>
+</div>
+<ul class="dotmap__legend">
+  <li><span class="dotmap__key dotmap__pin--lived"></span>Lived / studied</li>
+  <li><span class="dotmap__key dotmap__pin--conference"></span>Conference / visit</li>
+  {% assign collabs = site.data.footprint | where: "kind", "collaborator" %}
+  {% if collabs.size > 0 %}<li><span class="dotmap__key dotmap__pin--collaborator"></span>Collaborator</li>{% endif %}
+</ul>
