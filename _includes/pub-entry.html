@@ -24,7 +24,7 @@
       {% if first_two == "Qiu Z" %}
         {% if authors_raw contains "Qiu Z#" %}<span class="tag tag--accent">Co-first author</span>{% else %}<span class="tag tag--accent">First author</span>{% endif %}
       {% endif %}
-      {% if post.paperurl %}<a class="tag tag--link" href="{{ post.paperurl }}"><i class="fas fa-external-link-alt" aria-hidden="true"></i> DOI</a>{% endif %}
+      {% if post.paperurl %}<a class="tag tag--link" href="{{ post.paperurl }}"><i class="fas fa-external-link-alt" aria-hidden="true"></i> {% if post.paperurl contains "doi.org" %}DOI{% else %}Paper{% endif %}</a>{% endif %}
       <a class="tag tag--link" href="{{ base_path }}{{ post.url }}"><i class="fas fa-align-left" aria-hidden="true"></i> Abstract</a>
     </div>
   </div>
