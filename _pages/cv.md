@@ -13,9 +13,11 @@ redirect_from:
 
 Research Focus
 ======
-<p class="cv-focus">I develop encoding-efficient MRI acquisition and reconstruction that make subtle brain physiology measurable in patients, beginning with tissue&ndash;CSF water exchange as a window on glymphatic function.</p>
+<p class="cv-focus">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 
-This builds on a progression in what I encode: space (Wave-CAIPI, PhD), tissue parameters (multidimensional MR fingerprinting, CWRU), and now physiology (McLean Hospital / Harvard Medical School). Long term, I aim to combine glymphatic and metabolic (¹H-MRSI) imaging with neuromodulation to study Alzheimer's disease and schizophrenia.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+
+During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that measuring water exchange accurately requires.
 
 Education
 ======
