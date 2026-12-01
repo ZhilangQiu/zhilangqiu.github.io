@@ -6,7 +6,7 @@
   lat: 23.13
   lon: 113.26
   dx: -6
-- label: "Beijing: University of Chinese Academy of Sciences"
+- label: "Beijing: PhD coursework, University of Chinese Academy of Sciences (2015-2016)"
   kind: lived
   lat: 39.90
   lon: 116.40
@@ -28,8 +28,8 @@
   kind: conference
   lat: 34.87
   lon: -111.76
-- label: "New Hampshire: Gordon Research Conference (Jul 2024)"
+- label: "Andover, NH: Gordon Research Conference on In Vivo Magnetic Resonance (Jul 2024)"
   kind: conference
-  lat: 43.70
-  lon: -71.60
+  lat: 43.44
+  lon: -71.82
   dy: -5
