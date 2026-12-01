@@ -11,5 +11,6 @@
       {% if post.type %}<span class="tag tag--accent">{{ post.type }}</span>{% endif %}
       {{ post.venue }}{% if post.location %} &middot; {{ post.location }}{% endif %}
     </div>
+    {% if post.presenter %}<div class="talk__presenter">Presented by {{ post.presenter }}</div>{% endif %}
   </div>
 </li>
