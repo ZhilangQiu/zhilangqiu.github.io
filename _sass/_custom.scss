@@ -8,6 +8,7 @@ $ink-soft:     #475467;
 $muted:        #6b7385;
 $line:         #e4e7ec;
 $surface:      #f6f8fb;
+$page-bg:      #f6f8fb;
 $accent:       #1f4fbf;
 $accent-dark:  #173c94;
 $accent-soft:  #eaf0fc;
@@ -23,7 +24,7 @@ html { font-size: 16px; }
 body {
   font-family: $font-sans;
   color: $ink-soft;
-  background: #fff;
+  background: $page-bg;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -75,7 +76,7 @@ a {
 /* ---------- Masthead ---------- */
 
 .masthead {
-  background: rgba(255, 255, 255, 0.96);
+  background: rgba(246, 248, 251, 0.96);
   border-bottom: 1px solid $line;
   box-shadow: none;
 }
@@ -159,7 +160,7 @@ a {
   padding: 0.2em 0.65em;
   margin: 0 0.35em 0.35em 0;
   border-radius: 999px;
-  background: $surface;
+  background: #fff;
   border: 1px solid $line;
   color: $ink-soft;
   white-space: nowrap;
@@ -367,7 +368,7 @@ ul.talk-list {
   flex: 0 0 3.6rem;
   text-align: center;
   border-radius: 10px;
-  background: $surface;
+  background: #fff;
   border: 1px solid $line;
   padding: 0.35em 0;
   line-height: 1.2;
@@ -452,7 +453,7 @@ a.talk__title, a.talk__title:visited {
 /* ---------- Footer ---------- */
 
 .page__footer {
-  background-color: $surface;
+  background-color: #eef2f7;
   border-top: 1px solid $line;
   color: $muted;
   margin-top: 3em;
