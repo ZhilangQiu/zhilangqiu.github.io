@@ -481,3 +481,95 @@ mjx-container, .MathJax_CHTML { max-width: 100%; overflow-x: auto; }
   padding: 0;
   border: 0;
 }
+
+/* ---------- Academic Footprint (dot-matrix map) ---------- */
+
+$pin-lived:        #b5652b;
+$pin-conference:   #3f6fd1;
+$pin-collaborator: #1f8a70;
+
+.dotmap {
+  position: relative;
+  margin: 0.8em 0 0.6em;
+}
+
+.dotmap__dots {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 200 / 77;
+
+  path {
+    fill: none;
+    stroke: #c9ced8;
+    stroke-width: 0.62;
+    stroke-linecap: round;
+  }
+}
+
+.dotmap__pin {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  margin: -6px 0 0 -6px;
+  padding: 0;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(28, 36, 51, 0.3);
+  transition: transform 0.15s;
+
+  &:hover, &:focus-visible { transform: scale(1.35); z-index: 3; outline: none; }
+
+  &:after {
+    content: attr(data-label);
+    position: absolute;
+    left: 50%;
+    bottom: calc(100% + 8px);
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 240px;
+    padding: 0.4em 0.65em;
+    border-radius: 6px;
+    background: $ink;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.35;
+    text-align: left;
+    white-space: normal;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+  }
+
+  &:hover:after, &:focus:after { opacity: 1; }
+}
+
+.dotmap__pin--tip-left:after  { left: -6px; transform: none; }
+.dotmap__pin--tip-right:after { left: auto; right: -6px; transform: none; }
+
+.dotmap__pin--lived        { background: $pin-lived; }
+.dotmap__pin--conference   { background: $pin-conference; }
+.dotmap__pin--collaborator { background: $pin-collaborator; }
+
+.page__content ul.dotmap__legend,
+ul.dotmap__legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.4rem;
+  margin: 0;
+  padding: 0;
+
+  li { margin: 0; font-size: 0.82rem; color: $muted; }
+}
+
+.dotmap__key {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 0.45em;
+  vertical-align: 0;
+}

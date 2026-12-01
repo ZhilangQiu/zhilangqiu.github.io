@@ -98,3 +98,7 @@ His work focuses on pushing the limits of scan efficiency, sensitivity, and spec
   {% for post in pubs limit: 5 %}{% include pub-entry.html %}{% endfor %}
 </ul>
 <p><a href="{{ base_path }}/publications/">All publications &rarr;</a></p>
+
+## Academic Footprint
+
+{% include footprint.html %}

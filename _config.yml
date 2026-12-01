@@ -131,6 +131,7 @@ exclude:
   - .sass-cache
   - CHANGELOG
   - CLAUDE.md
+  - scripts
   - Capfile
   - Gemfile
   - Gruntfile.js

@@ -1,0 +1,35 @@
+# Places shown on the "Academic Footprint" map on the home page.
+# kind: lived | conference | collaborator
+# dx / dy: optional pixel nudges to separate pins that would overlap.
+- label: "Guangzhou: BEng, Southern Medical University (2011-2015)"
+  kind: lived
+  lat: 23.13
+  lon: 113.26
+  dx: -6
+- label: "Beijing: University of Chinese Academy of Sciences"
+  kind: lived
+  lat: 39.90
+  lon: 116.40
+- label: "Shenzhen: PhD research, SIAT, Chinese Academy of Sciences (2015-2021)"
+  kind: lived
+  lat: 22.54
+  lon: 114.06
+  dx: 6
+- label: "Cleveland: Case Western Reserve University (2021-2025)"
+  kind: lived
+  lat: 41.50
+  lon: -81.69
+- label: "Boston: McLean Hospital / Harvard Medical School (2025-present)"
+  kind: lived
+  lat: 42.39
+  lon: -71.18
+  dy: 4
+- label: "Arizona: ISMRM Workshop on Data Sampling & Image Reconstruction (Jan 2023)"
+  kind: conference
+  lat: 34.87
+  lon: -111.76
+- label: "New Hampshire: Gordon Research Conference (Jul 2024)"
+  kind: conference
+  lat: 43.70
+  lon: -71.60
+  dy: -5
