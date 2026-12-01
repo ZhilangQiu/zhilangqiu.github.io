@@ -19,9 +19,9 @@ Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-F
   <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Markers like this are indirect and their specificity is debated, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
 
-During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging, which is what measuring water exchange accurately requires.
+During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that measuring water exchange accurately requires.
 
 <div class="tag-row">
   <span class="tag">Pulse Sequence Design</span>
@@ -56,7 +56,7 @@ During my PhD and postdoctoral training I built experience in non-Cartesian acqu
   <div class="card arc__step arc__step--now">
     <div class="card__kicker">2 &middot; In development</div>
     <h3 class="card__title">A more specific measurement: tissue&ndash;CSF water exchange</h3>
-    <p>Existing markers are indirect. I am developing an acquisition and reconstruction approach, combining efficient non-Cartesian encoding, k-t sampling, and subspace reconstruction, that captures tissue and CSF signals together to measure their water exchange more directly.</p>
+    <p>Existing markers are indirect. I am developing a more direct measurement of tissue&ndash;CSF water exchange; methodological details will follow publication.</p>
   </div>
   <div class="card arc__step">
     <div class="card__kicker">3 &middot; Long-term goal</div>

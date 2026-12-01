@@ -12,13 +12,13 @@ author_profile: true
   <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Markers like this are indirect and their specificity is debated, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
 
 <section class="topic topic--text">
   <div class="topic__body">
     <div class="card__kicker">1 &middot; Entry point &middot; McLean Hospital / Harvard Medical School</div>
     <h2 class="topic__title">Glymphatic imaging with an existing marker</h2>
-    <p>Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we characterize glymphatic dysfunction and its age-related trajectories across schizophrenia, bipolar disorder, and depression. DTI-ALPS is an established but indirect marker, and its specificity is debated; this motivates the next step.</p>
+    <p>Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we characterize glymphatic dysfunction and its age-related trajectories across schizophrenia, bipolar disorder, and depression. DTI-ALPS is an established but indirect, diffusion-based marker; this motivates the next step.</p>
     <p class="topic__links">Status: manuscript under revision. Related: <a href="{{ base_path }}/talks/2026-ismrm-glymphatic-dti-alps">ISMRM 2026 Power Pitch</a> (Second Place, MR in Psychiatry Study Group Award)</p>
   </div>
 </section>
@@ -27,7 +27,7 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   <div class="topic__body">
     <div class="card__kicker">2 &middot; In development &middot; McLean Hospital / Harvard Medical School</div>
     <h2 class="topic__title">A more specific measurement: tissue&ndash;CSF water exchange</h2>
-    <p>I am developing a pulse sequence and reconstruction approach that captures tissue and CSF signals together, combining efficient spiral / non-Cartesian spatial encoding, k-t sampling, and subspace reconstruction, to measure the rate of water exchange between brain tissue and CSF more directly than existing markers.</p>
+    <p>I am developing a more direct measurement of the water exchange between brain tissue and CSF. Methodological details will follow publication.</p>
   </div>
 </section>
 
@@ -41,7 +41,7 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
 
 <h2 class="foundation__title">Technical foundation</h2>
 
-<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging, which is what measuring water exchange accurately requires.</p>
+<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that measuring water exchange accurately requires.</p>
 
 <section class="topic">
   <figure class="topic__media">
@@ -72,5 +72,12 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
     <p>Gradient encoding is fast compared with encoding by repeated RF excitations. Wave-CAIPI exploits this by adding sinusoidal gradients during the readout and pairing them with multi-channel receive arrays, spreading aliasing so that parallel imaging stays well conditioned at high acceleration.</p>
     <p>I worked on wave-gradient parameter optimization, wave encoding with virtual conjugate coils, aliasing-free reduced field-of-view imaging, and wave-encoded bSSFP, with applications such as high-resolution vessel wall imaging.</p>
     <p class="topic__links">Related: <a href="{{ base_path }}/publication/2020-wave-caipi-optimization">MRM 2020</a> &middot; <a href="{{ base_path }}/publication/2021-vcc-wave">MRM 2021</a> &middot; <a href="{{ base_path }}/publication/2021-01-01-bssfp-wave-caipi-ieee">IEEE TMI 2021</a> &middot; <a href="{{ base_path }}/publication/2022-aliasing-free-rfov">MRM 2022</a></p>
+  </div>
+</section>
+
+<section class="topic topic--text">
+  <div class="topic__body">
+    <div class="card__kicker">Other ongoing work</div>
+    <p>³¹P magnetization transfer MR spectroscopic imaging to assess cerebral energy metabolism and metabolic exchange.</p>
   </div>
 </section>
