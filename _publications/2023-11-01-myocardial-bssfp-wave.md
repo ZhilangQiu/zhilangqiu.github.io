@@ -7,6 +7,7 @@ redirect_from:
 excerpt: 'A high-resolution single-shot myocardial imaging technique combining bSSFP acquisition with wave encoding for improved parallel imaging acceleration, achieving high spatial resolution within a single heartbeat.'
 date: 2023-11-01
 venue: 'Medical Physics'
+venue_short: 'Med Phys'
 paperurl: 'https://doi.org/10.1002/mp.16773'
 citation: 'Zhu Y, Wang C, Su S, <b>Qiu Z</b>, Yan Z, Liang D, Wang Y, Wang H. &quot;High resolution single-shot myocardial imaging using bSSFP with wave encoding.&quot; <i>Medical Physics</i>. 2023; 50(11):7039-48.'
 ---
