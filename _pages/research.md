@@ -18,7 +18,7 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   <div class="topic__body">
     <div class="card__kicker">1 &middot; Entry point &middot; McLean Hospital / Harvard Medical School</div>
     <h2 class="topic__title">Glymphatic imaging with an existing marker</h2>
-    <p>Alzheimer's disease and schizophrenia share overlapping mechanisms of cognitive impairment, and impaired brain waste clearance (glymphatic dysfunction) is a candidate contributor. Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we compared glymphatic function across the lifespan in healthy controls, people at clinical high risk (CHR) for psychosis, schizophrenia, and Alzheimer's disease.</p>
+    <p>Alzheimer's disease and schizophrenia share overlapping mechanisms of cognitive impairment, and impaired brain waste clearance (glymphatic dysfunction) is a candidate contributor. Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we compared glymphatic function across the lifespan in healthy controls and four clinical groups: clinical high risk (CHR) for psychosis, first-episode psychosis (FEP), chronic schizophrenia, and Alzheimer's disease.</p>
     <ul class="findings">
       <li><strong>Global decline:</strong> the ALPS index fell with age in every group, most steeply in Alzheimer's disease.</li>
       <li><strong>Schizophrenia:</strong> an early, steep decline followed by a plateau, consistent with neurodevelopmental vulnerability.</li>
@@ -31,7 +31,7 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   <div class="topic__media">
   <figure class="topic__figure">
     <a href="{{ base_path }}/images/research/dti_alps_age.png"><img src="{{ base_path }}/images/research/dti_alps_age.png" loading="lazy" alt="Scatter plot of DTI-ALPS index versus age with fitted trajectories and confidence bands for healthy controls, clinical high risk, schizophrenia and Alzheimer's disease"></a>
-    <figcaption>DTI-ALPS index versus age with fitted lifespan trajectories (shaded: confidence bands) for healthy controls (HC), clinical high risk for psychosis (CHR), schizophrenia (SZ), and Alzheimer's disease (AD). Qiu Z, Wang C, Weerasekera A, Ameer MR, Stein A, &Ouml;ng&uuml;r D, Du F. ISMRM 2026, #551-03-006.</figcaption>
+    <figcaption>DTI-ALPS index versus age with fitted lifespan trajectories (shaded: confidence bands) for healthy controls (HC), clinical high risk for psychosis (CHR), schizophrenia (SZ; first-episode psychosis and chronic schizophrenia), and Alzheimer's disease (AD). Qiu Z, Wang C, Weerasekera A, Ameer MR, Stein A, &Ouml;ng&uuml;r D, Du F. ISMRM 2026, #551-03-006.</figcaption>
   </figure>
   </div>
 </section>
