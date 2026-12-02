@@ -19,9 +19,9 @@ Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-F
   <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.
 
-During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that measuring water exchange accurately requires.
+During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that such measurements require.
 
 <div class="tag-row">
   <span class="tag">Pulse Sequence Design</span>
@@ -55,13 +55,13 @@ During my PhD and postdoctoral training I built experience in non-Cartesian acqu
   </div>
   <div class="card arc__step arc__step--now">
     <div class="card__kicker">2 &middot; In development</div>
-    <h3 class="card__title">A more specific measurement: tissue&ndash;CSF water exchange</h3>
-    <p>Existing markers are indirect. I am developing a more direct measurement of tissue&ndash;CSF water exchange; methodological details will follow publication.</p>
+    <h3 class="card__title">Toward more specific measurements</h3>
+    <p>Existing markers are indirect. I am developing new MRI methods for more direct and specific measurement of glymphatic physiology. Details will follow publication.</p>
   </div>
   <div class="card arc__step">
     <div class="card__kicker">3 &middot; Long-term goal</div>
-    <h3 class="card__title">Does an intervention act on this process?</h3>
-    <p>Use the exchange measurement to test whether neurostimulation changes tissue&ndash;CSF water exchange in patients, with ¹H-MRSI as a complementary readout.</p>
+    <h3 class="card__title">From methods to patients</h3>
+    <p>Apply these measurements to study glymphatic physiology in patients with neuropsychiatric disorders.</p>
   </div>
 </div>
 
