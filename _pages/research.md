@@ -12,7 +12,7 @@ author_profile: true
   <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
 </div>
 
-I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing a more direct measurement of tissue&ndash;CSF water exchange. Long term, I plan to use it to test whether neurostimulation acts on this physiological process in patients, with ¹H-MRSI as a complementary readout.
+I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.
 
 <section class="topic topic--text">
   <div class="topic__body">
@@ -26,22 +26,22 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
 <section class="topic topic--text">
   <div class="topic__body">
     <div class="card__kicker">2 &middot; In development &middot; McLean Hospital / Harvard Medical School</div>
-    <h2 class="topic__title">A more specific measurement: tissue&ndash;CSF water exchange</h2>
-    <p>I am developing a more direct measurement of the water exchange between brain tissue and CSF. Methodological details will follow publication.</p>
+    <h2 class="topic__title">Toward more specific measurements</h2>
+    <p>I am developing new MRI methods for more direct and specific measurement of glymphatic physiology. Details will follow publication.</p>
   </div>
 </section>
 
 <section class="topic topic--text">
   <div class="topic__body">
     <div class="card__kicker">3 &middot; Long-term goal</div>
-    <h2 class="topic__title">Does an intervention act on this process?</h2>
-    <p>With a direct exchange measurement in hand, the aim is to test whether neurostimulation changes tissue&ndash;CSF water exchange in patients, with ¹H-MRSI (building on the SPICE framework) as a complementary readout.</p>
+    <h2 class="topic__title">From methods to patients</h2>
+    <p>The long-term aim is to apply these measurements to study glymphatic physiology in patients with neuropsychiatric disorders.</p>
   </div>
 </section>
 
 <h2 class="foundation__title">Technical foundation</h2>
 
-<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that measuring water exchange accurately requires.</p>
+<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that such measurements require.</p>
 
 <section class="topic">
   <figure class="topic__media">
