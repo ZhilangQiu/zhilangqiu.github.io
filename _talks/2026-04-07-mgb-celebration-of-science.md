@@ -2,9 +2,9 @@
 title: "Glymphatic Dysfunction and Lifespan Trajectories Across Neuropsychiatric Disorders Revealed by DTI-ALPS"
 collection: talks
 type: "Poster"
-permalink: /talks/2026-03-02-harvard-psychiatry-research-day
-venue: "Harvard Psychiatry Research Day"
-date: 2026-03-02
+permalink: /talks/2026-04-01-mgb-celebration-of-science
+venue: "Inaugural Mass General Brigham Celebration of Science"
+date: 2026-04-07
 location: "Boston, MA, USA"
 ---
 

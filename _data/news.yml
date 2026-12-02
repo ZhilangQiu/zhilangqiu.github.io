@@ -1,13 +1,15 @@
 # News items, newest first. `text` may contain inline HTML links.
 - date: 2026-05-01
   text: 'Our DTI-ALPS study of glymphatic function across neuropsychiatric disorders received <strong>Second Place, MR in Psychiatry Study Group Award</strong> at ISMRM 2026 in Cape Town (Power Pitch).'
-- date: 2026-04-01
+- date: 2026-04-07
   text: 'Presented our DTI-ALPS glymphatic study as a poster at the inaugural <strong>Mass General Brigham Celebration of Science</strong> in Boston.'
-- date: 2026-03-02
-  text: 'Posters on glymphatic dysfunction across neuropsychiatric disorders at <strong>Harvard Psychiatry Research Day</strong> and the <strong>ISMRM Workshop on Fluids, Flows, and Clearance in the Brain</strong> (Orange, CT).'
+- date: 2026-03-17
+  text: 'Presented a poster on glymphatic dysfunction and age-related trajectories across neuropsychiatric disorders at the <strong>ISMRM Workshop on Fluids, Flows, and Clearance in the Brain</strong> in Orange, CT.'
+- date: 2026-03-11
+  text: 'Presented our DTI-ALPS glymphatic study as a poster at <strong>Harvard Psychiatry Research Day</strong> in Boston.'
 - date: 2026-02-19
   text: 'Paper on deep learning&ndash;based brain age in bipolar disorder and schizophrenia published in <a href="https://doi.org/10.1002/hbm.70479"><i>Human Brain Mapping</i></a>.'
-- date: 2026-01-15
+- date: 2026-01-28
   text: 'Presented a poster on glymphatic function across neuropsychiatric disorders at <strong>McLean Research Day</strong>.'
 - date: 2025-03-01
   text: 'Joined McLean Hospital / Harvard Medical School as a Postdoctoral Research Fellow.'

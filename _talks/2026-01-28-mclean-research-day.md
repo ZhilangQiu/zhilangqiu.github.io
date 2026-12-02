@@ -4,7 +4,7 @@ collection: talks
 type: "Poster"
 permalink: /talks/2026-01-01-mclean-research-day
 venue: "McLean Research Day"
-date: 2026-01-01
+date: 2026-01-28
 location: "Belmont, MA, USA"
 ---
 
