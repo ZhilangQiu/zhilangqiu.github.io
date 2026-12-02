@@ -9,7 +9,7 @@ date: 2021-01-01
 venue: 'IEEE Transactions on Medical Imaging'
 venue_short: 'IEEE TMI'
 selected: true
-paperurl: 'https://pubmed.ncbi.nlm.nih.gov/32886608/'
+paperurl: 'https://doi.org/10.1109/TMI.2020.3021737'
 citation: 'Su S#, <b>Qiu Z</b>#, Luo C, Shi C, Wan L, Zhu Y, Li Y, Liu X, Zheng H, Liang D, Wang H. &quot;Accelerated 3D bSSFP Using a Modified Wave-CAIPI Technique with Truncated Wave Gradients.&quot; <i>IEEE Trans Med Imaging</i>. 2021; 40:48-58.'
 ---
 
