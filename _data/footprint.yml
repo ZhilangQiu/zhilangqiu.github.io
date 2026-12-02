@@ -33,3 +33,9 @@
   lat: 43.44
   lon: -71.82
   dy: -5
+- label: "Orange, CT: ISMRM Workshop on Fluids, Flows, and Clearance in the Brain (Mar 2026)"
+  kind: conference
+  lat: 41.28
+  lon: -73.03
+  dx: -9
+  dy: 6
