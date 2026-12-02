@@ -116,6 +116,6 @@ redirect_from:
 
 <section class="home-section">
 <h2 class="home-section__title">Beyond Research</h2>
-<p>Away from the scanner, you'll most likely find me at a table-tennis table, on a New England trail, or wandering through Boston's museums and parks. I keep a small journal of these outings at <a href="https://zhilangqiu.pages.dev">zhilangqiu.pages.dev</a>.</p>
+<p>Away from the scanner, you'll most likely find me at a table-tennis table, on a New England trail, or wandering through Boston's museums and parks. I keep a small journal of these outings: <a href="https://zhilangqiu.pages.dev"><i>Off the Scanner</i></a>.</p>
 <p>If you're working on something related, or just want to say hi, <a href="mailto:{{ site.author.email }}">drop me a line</a>.</p>
 </section>
