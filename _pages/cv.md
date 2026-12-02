@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<p class="cv-download"><a href="{{ base_path }}/files/CV_Zhilang_Qiu.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+
 <div class="cv" markdown="1">
 
 Research Focus
@@ -51,12 +53,16 @@ Experience
 Publications
 ======
 {% assign pubs = site.publications | sort: "date" | reverse %}
-<ul class="pub-list">{% for post in pubs %}{% include pub-entry.html %}{% endfor %}</ul>
+<ul class="rail-list pub-list">{% for post in pubs %}{% include pub-entry.html %}{% endfor %}</ul>
 
-Talks & Presentations
+Conference Papers & Abstracts
+======
+{% include abstracts-list.html %}
+
+Presentations
 ======
 {% assign talks = site.talks | sort: "date" | reverse %}
-<ul class="talk-list">{% for post in talks %}{% include talk-entry.html %}{% endfor %}</ul>
+<ul class="rail-list talk-list">{% for post in talks %}{% include talk-entry.html %}{% endfor %}</ul>
 
 Awards & Honors
 ======

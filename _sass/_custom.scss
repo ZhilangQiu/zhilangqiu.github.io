@@ -1078,3 +1078,21 @@ ul.footer-links {
 
 /* Single column: text first, then its figures */
 .topic .topic__body { order: -1; }
+
+/* Conference abstracts: unlinked titles in the same serif as journal titles */
+li.rail.abstract span.pub__title {
+  display: block;
+  font-family: $font-serif;
+  font-size: 0.98rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: $ink;
+}
+
+.archive p.jump-links { font-size: 0.88rem; color: $muted; }
+
+.archive p.cv-download {
+  margin: -0.4em 0 1.2em;
+  font-size: 0.9rem;
+  i { color: $accent; margin-right: 0.3em; }
+}

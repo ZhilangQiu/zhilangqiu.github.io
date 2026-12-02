@@ -1,0 +1,13 @@
+{% comment %} One conference paper/abstract row. Expects `a` from _data/abstracts.yml. {% endcomment %}
+{% assign authors = a.authors | replace: "Qiu Z", '<span class="pub__me">Qiu Z</span>' %}
+<li class="rail pub abstract">
+  <div class="rail__label">
+    <span class="rail__venue">{{ a.venue_short }}{% unless include.hide_year %} {{ a.year }}{% endunless %}</span>
+    {% if a.type %}<span class="rail__badge">{{ a.type }}</span>{% endif %}
+  </div>
+  <div class="rail__body">
+    <span class="pub__title">{{ a.title }}</span>
+    <div class="pub__authors">{{ authors }}</div>
+    <div class="pub__venue">{{ a.where }}</div>
+  </div>
+</li>
