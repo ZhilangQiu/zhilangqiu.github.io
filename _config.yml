@@ -78,7 +78,7 @@ analytics:
     tracking_id          :
   # Cloudflare Web Analytics (private dashboard, no cookies). Paste the
   # token from Cloudflare > Analytics & Logs > Web Analytics > site > JS snippet.
-  cloudflare_token       : ""
+  cloudflare_token       : "95d70a2f71ce48dd9f9d66950383186b"
 
 
 # Site Author
