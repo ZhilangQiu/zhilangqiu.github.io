@@ -9,6 +9,8 @@ redirect_from:
 
 {% include base_path %}
 
+<p class="cv-download"><a href="{{ base_path }}/files/CV_Zhilang_Qiu.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+
 <div class="cv" markdown="1">
 
 Research Focus
