@@ -17,7 +17,7 @@ Program #551-03-006 (Abstract #4752). Power Pitch, delivered by Shuangwei Chai o
 
 ![DTI-ALPS index versus age for HC, CHR, SZ and AD]({{ base_path }}/images/research/dti_alps_age.png)
 
-**Background.** Alzheimer's disease (AD) and schizophrenia (SZ) share overlapping biological mechanisms underlying cognitive impairment. Impaired waste clearance (glymphatic dysfunction) is a potential contributor across neuropsychiatric disorders, and DTI-ALPS offers a noninvasive way to assess glymphatic function across the lifespan.
+**Background.** Alzheimer's disease (AD) and schizophrenia (SZ) share overlapping biological mechanisms underlying cognitive impairment. Impaired waste clearance (glymphatic dysfunction) is a potential contributor across neuropsychiatric disorders, and DTI-ALPS offers a noninvasive way to assess glymphatic function across the lifespan. We applied DTI-ALPS to healthy controls and to people at clinical high risk (CHR) for psychosis, with first-episode psychosis (FEP), with chronic schizophrenia, and with Alzheimer's disease (AD).
 
 **Findings.**
 - *Global decline:* DTI-ALPS indices declined with age across all groups, with the steepest decline in AD.
