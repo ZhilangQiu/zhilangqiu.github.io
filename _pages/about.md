@@ -71,23 +71,23 @@ During my PhD and postdoctoral training I built experience in non-Cartesian acqu
 
 <ul class="timeline">
   <li>
-    <span class="timeline__date">2025 &ndash; now</span>
+    <span class="timeline__date">Mar 2025 &ndash; now</span>
     <div><strong>Postdoctoral Research Fellow</strong><br>McLean Hospital &middot; Department of Psychiatry, Harvard Medical School</div>
   </li>
   <li>
-    <span class="timeline__date">2023 &ndash; 2025</span>
+    <span class="timeline__date">Dec 2023 &ndash; Mar 2025</span>
     <div><strong>Research Scientist</strong><br>Department of Biomedical Engineering, Case Western Reserve University</div>
   </li>
   <li>
-    <span class="timeline__date">2021 &ndash; 2023</span>
+    <span class="timeline__date">Oct 2021 &ndash; Oct 2023</span>
     <div><strong>Postdoctoral Scholar</strong><br>Department of Biomedical Engineering, Case Western Reserve University</div>
   </li>
   <li>
-    <span class="timeline__date">2015 &ndash; 2021</span>
+    <span class="timeline__date">Sep 2015 &ndash; Jun 2021</span>
     <div><strong>PhD, Pattern Recognition and Intelligent Systems</strong><br>University of Chinese Academy of Sciences &middot; research at SIAT, Shenzhen</div>
   </li>
   <li>
-    <span class="timeline__date">2011 &ndash; 2015</span>
+    <span class="timeline__date">Sep 2011 &ndash; Jun 2015</span>
     <div><strong>BEng, Biomedical Engineering</strong><br>Southern Medical University, Guangzhou</div>
   </li>
 </ul>
