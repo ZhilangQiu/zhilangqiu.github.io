@@ -14,12 +14,25 @@ author_profile: false
 
 I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.
 
-<section class="topic topic--text">
+<section class="topic">
   <div class="topic__body">
     <div class="card__kicker">1 &middot; Entry point &middot; McLean Hospital / Harvard Medical School</div>
     <h2 class="topic__title">Glymphatic imaging with an existing marker</h2>
-    <p>Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we characterize glymphatic dysfunction and its age-related trajectories across schizophrenia, bipolar disorder, and depression. DTI-ALPS is an established but indirect, diffusion-based marker; this motivates the next step.</p>
-    <p class="topic__links">Status: manuscript under revision. Related: <a href="{{ base_path }}/talks/2026-ismrm-glymphatic-dti-alps">ISMRM 2026 Power Pitch</a> (Second Place, MR in Psychiatry Study Group Award)</p>
+    <p>Alzheimer's disease and schizophrenia share overlapping mechanisms of cognitive impairment, and impaired brain waste clearance (glymphatic dysfunction) is a candidate contributor. Using diffusion tensor image analysis along the perivascular space (DTI-ALPS), we compared glymphatic function across the lifespan in healthy controls, people at clinical high risk (CHR) for psychosis, schizophrenia, and Alzheimer's disease.</p>
+    <ul class="findings">
+      <li><strong>Global decline:</strong> the ALPS index fell with age in every group, most steeply in Alzheimer's disease.</li>
+      <li><strong>Schizophrenia:</strong> an early, steep decline followed by a plateau, consistent with neurodevelopmental vulnerability.</li>
+      <li><strong>Alzheimer's disease:</strong> a continuous, rapid decline, consistent with ongoing neurodegeneration.</li>
+      <li><strong>Clinical high risk:</strong> an intermediate pattern between controls and the clinical groups.</li>
+    </ul>
+    <p>Glymphatic dysfunction may be a shared mechanism with disease-specific timing. DTI-ALPS, however, is an indirect, diffusion-based marker, which motivates the next step.</p>
+    <p class="topic__links">ISMRM 2026, program #551-03-006 (Power Pitch; Second Place, MR in Psychiatry Study Group Award). <a href="{{ base_path }}/talks/2026-ismrm-glymphatic-dti-alps">Talk details</a></p>
+  </div>
+  <div class="topic__media">
+  <figure class="topic__figure">
+    <a href="{{ base_path }}/images/research/dti_alps_age.png"><img src="{{ base_path }}/images/research/dti_alps_age.png" loading="lazy" alt="Scatter plot of DTI-ALPS index versus age with fitted trajectories and confidence bands for healthy controls, clinical high risk, schizophrenia and Alzheimer's disease"></a>
+    <figcaption>DTI-ALPS index versus age with fitted lifespan trajectories (shaded: confidence bands) for healthy controls (HC), clinical high risk for psychosis (CHR), schizophrenia (SZ), and Alzheimer's disease (AD). Qiu Z, Wang C, Weerasekera A, Ameer MR, Stein A, &Ouml;ng&uuml;r D, Du F. ISMRM 2026, #551-03-006.</figcaption>
+  </figure>
   </div>
 </section>
 
