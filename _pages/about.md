@@ -16,7 +16,7 @@ Zhilang Qiu, PhD, is a Postdoctoral Research Fellow in the Laboratory for High-F
 
 <div class="focus">
   <div class="focus__label">Research focus</div>
-  <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, starting with tissue&ndash;CSF water exchange.</p>
+  <p class="focus__text">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, with a current focus on glymphatic physiology.</p>
 </div>
 
 I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.
@@ -26,7 +26,7 @@ During my PhD and postdoctoral training I built experience in non-Cartesian acqu
 <div class="tag-row">
   <span class="tag">Pulse Sequence Design</span>
   <span class="tag">Image Reconstruction</span>
-  <span class="tag">Tissue&ndash;CSF Water Exchange</span>
+  <span class="tag">Neuropsychiatric Disorders</span>
   <span class="tag">Glymphatic Imaging</span>
   <span class="tag">Non-Cartesian &amp; Subspace Methods</span>
   <span class="tag">Quantitative MRI</span>
