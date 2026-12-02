@@ -7,6 +7,8 @@ redirect_from:
 excerpt: 'A modified Wave-CAIPI technique with truncated wave gradients for accelerating 3D balanced steady-state free precession (bSSFP) imaging, reducing g-factor penalty while preserving bSSFP contrast characteristics.'
 date: 2021-01-01
 venue: 'IEEE Transactions on Medical Imaging'
+venue_short: 'IEEE TMI'
+selected: true
 paperurl: 'https://doi.org/10.1109/TMI.2020.3024228'
 citation: 'Su S#, <b>Qiu Z</b>#, Luo C, Shi C, Wan L, Zhu Y, Li Y, Liu X, Zheng H, Liang D, Wang H. &quot;Accelerated 3D bSSFP Using a Modified Wave-CAIPI Technique with Truncated Wave Gradients.&quot; <i>IEEE Trans Med Imaging</i>. 2021; 40:48-58.'
 ---

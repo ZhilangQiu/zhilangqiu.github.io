@@ -7,6 +7,7 @@ redirect_from:
 excerpt: 'A rapid variable flip angle sequence for positive susceptibility contrast imaging of clinical metal seeds (e.g., brachytherapy seeds), enabling reliable visualization of metallic implants in MRI without the typical susceptibility-induced signal voids.'
 date: 2022-01-01
 venue: 'Journal of Magnetic Resonance'
+venue_short: 'JMR'
 paperurl: 'https://doi.org/10.1016/j.jmr.2022.107232'
 citation: 'Shi C, <b>Qiu Z</b>, Liu C, Chen H, Ye Y, Zhu Y, Liu X, Zheng H, Liang D, Wang H. &quot;Rapid variable flip angle positive susceptibility contrast imaging for clinical metal seeds.&quot; <i>Journal Magn Reson</i>. 2022; 340:107232.'
 ---

@@ -1,11 +1,17 @@
 {% include base_path %}
 {% comment %}
-  Compact publication entry. Expects `post` (a publications document).
+  Publication row: left rail (venue + year, authorship badge), right content.
+  Expects `post` (a publications document). Pass `hide_year=true` when the
+  list is already grouped by year.
+
   Citations are stored as: Authors. &quot;Title.&quot; <i>Journal</i>. Year; Vol:Pages.
   The author list and the journal details are pulled out of that string so
   the title is not repeated.
 {% endcomment %}
 {% assign title = post.title | markdownify | remove: "<p>" | remove: "</p>" | strip %}
+{% assign authors_raw = "" %}
+{% assign details = "" %}
+{% assign cparts = "" | split: "" %}
 {% if post.citation %}
   {% assign cparts = post.citation | split: "&quot;" %}
   {% assign authors_raw = cparts[0] | remove: "<b>" | remove: "</b>" | strip %}
@@ -13,20 +19,21 @@
 {% endif %}
 {% assign first_two = authors_raw | slice: 0, 5 %}
 {% assign authors = authors_raw | replace: "#", "<sup>#</sup>" | replace: "Qiu Z", '<span class="pub__me">Qiu Z</span>' %}
-<li class="pub">
-  <div class="pub__body">
+<li class="rail pub">
+  <div class="rail__label">
+    <span class="rail__venue">{{ post.venue_short | default: post.venue }}{% unless include.hide_year %} {{ post.date | date: "%Y" }}{% endunless %}</span>
+    {% if authors_raw contains "Qiu Z#" %}<span class="rail__badge">Co-first author</span>{% elsif first_two == "Qiu Z" %}<span class="rail__badge">First author</span>{% endif %}
+  </div>
+  <div class="rail__body">
     <a class="pub__title" href="{{ base_path }}{{ post.url }}">{{ title }}</a>
-    {% if authors %}<div class="pub__authors">{{ authors }}</div>{% endif %}
+    {% if authors_raw != "" %}<div class="pub__authors">{{ authors }}</div>{% endif %}
     <div class="pub__venue">
-      {% if details and cparts.size > 2 %}{{ details }}{% else %}<i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}{% endif %}
+      {% if cparts.size > 2 %}{{ details }}{% else %}<i>{{ post.venue }}</i>, {{ post.date | date: "%Y" }}{% endif %}
     </div>
     <div class="pub__links">
-      {% if first_two == "Qiu Z" %}
-        {% if authors_raw contains "Qiu Z#" %}<span class="tag tag--accent">Co-first author</span>{% else %}<span class="tag tag--accent">First author</span>{% endif %}
-      {% endif %}
-      {% if post.paperurl %}<a class="tag tag--link" href="{{ post.paperurl }}"><i class="fas fa-external-link-alt" aria-hidden="true"></i> {% if post.paperurl contains "doi.org" %}DOI{% else %}Paper{% endif %}</a>{% endif %}
-      {% if post.codeurl %}<a class="tag tag--link" href="{{ post.codeurl }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
-      <a class="tag tag--link" href="{{ base_path }}{{ post.url }}"><i class="fas fa-align-left" aria-hidden="true"></i> Abstract</a>
+      {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
+      {% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}
+      <a href="{{ base_path }}{{ post.url }}">Abstract</a>
     </div>
   </div>
 </li>

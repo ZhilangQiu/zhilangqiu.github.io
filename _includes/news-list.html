@@ -1,10 +1,27 @@
-{% comment %} News list. Pass `limit` to show only the newest N items. {% endcomment %}
+{% comment %}
+  News list. `limit`: show only the newest N items; with `fold=true` the
+  rest go behind a "Show older news" toggle instead of being dropped.
+{% endcomment %}
 {% assign items = site.data.news | sort: "date" | reverse %}
-<ul class="news-list">
-  {% for n in items limit: include.limit | default: 1000 %}
-  <li class="news">
-    <span class="news__date">{{ n.date | date: "%b %Y" }}</span>
-    <span class="news__text">{{ n.text }}</span>
+{% assign n_show = include.limit | default: 1000 %}
+<ul class="rail-list news-list">
+  {% for n in items limit: n_show %}
+  <li class="rail news">
+    <div class="rail__label"><span class="rail__date">{{ n.date | date: "%b %Y" }}</span></div>
+    <div class="rail__body">{{ n.text }}</div>
   </li>
   {% endfor %}
 </ul>
+{% if include.fold and items.size > n_show %}
+<details class="older">
+  <summary>Show older news</summary>
+  <ul class="rail-list news-list">
+    {% for n in items offset: n_show %}
+    <li class="rail news">
+      <div class="rail__label"><span class="rail__date">{{ n.date | date: "%b %Y" }}</span></div>
+      <div class="rail__body">{{ n.text }}</div>
+    </li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}

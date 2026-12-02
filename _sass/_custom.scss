@@ -767,3 +767,314 @@ p.focus__text {
   font-weight: 500;
   color: $ink;
 }
+
+/* ==========================================================================
+   Layout v2: single centered column, name-card header on home,
+   one "label | content" row style for every list
+   ========================================================================== */
+
+$column: 47rem;
+$rail-label: 9.75rem;
+
+#main .page,
+#main .archive {
+  float: none;
+  width: auto;
+  max-width: $column;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#main .page .page__inner-wrap { float: none; width: auto; }
+
+/* Section headings: short accent rule instead of a full-width line */
+.page__content,
+.archive {
+  h1, h2 {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+  h1:after, h2:after {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 2px;
+    margin-top: 0.45em;
+    background: $accent;
+  }
+  h2.pub-year__label:after,
+  h2.topic__title:after,
+  h1.page__title:after,
+  h1.hero__name:after { display: none; }
+}
+
+/* ---------- Home: name-card header ---------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 128px 1fr;
+  gap: 1.6rem;
+  align-items: start;
+  padding: 0.6rem 0 1.8rem;
+  border-bottom: 1px solid $line;
+}
+
+.hero__photo {
+  width: 128px;
+  height: 128px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px $line, 0 6px 16px rgba(28, 36, 51, 0.10);
+}
+
+.page__content h1.hero__name,
+h1.hero__name {
+  font-family: $font-serif;
+  font-size: 2.3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  color: $ink;
+  margin: 0;
+}
+
+.hero__cjk {
+  font-family: $font-serif;
+  font-size: 0.6em;
+  font-weight: 400;
+  color: $muted;
+  margin-left: 0.3em;
+  letter-spacing: 0.04em;
+}
+
+.page__content p.hero__role,
+p.hero__role {
+  font-size: 0.92rem;
+  color: $muted;
+  margin: 0.35em 0 0.9em;
+}
+
+.page__content p.hero__lead,
+p.hero__lead {
+  font-family: $font-serif;
+  font-size: 1.22rem;
+  line-height: 1.5;
+  color: $ink;
+  margin: 0 0 0.6em;
+}
+
+.page__content p.hero__sub,
+p.hero__sub {
+  font-size: 0.93rem;
+  color: $ink-soft;
+  margin: 0 0 0.9em;
+}
+
+.page__content ul.hero__links,
+ul.hero__links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1.1rem;
+  margin: 0;
+  padding: 0;
+
+  li { margin: 0; font-size: 0.86rem; }
+  a, a:visited { color: $ink-soft; text-decoration: none; }
+  a:hover { color: $accent; }
+  i { color: $accent; margin-right: 0.35em; }
+}
+
+@media (max-width: 37.5em) {
+  .hero { grid-template-columns: 1fr; gap: 1rem; }
+  .hero__photo { width: 96px; height: 96px; }
+  .page__content h1.hero__name, h1.hero__name { font-size: 1.9rem; }
+}
+
+/* ---------- Home sections ---------- */
+
+.home-section { margin-top: 2.6rem; }
+
+.page__content h2.home-section__title,
+h2.home-section__title {
+  font-size: 1.4rem;
+  margin: 0 0 0.9rem;
+}
+
+.home-section__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.page__content a.home-section__aside,
+a.home-section__aside {
+  font-size: 0.84rem;
+  color: $muted;
+  text-decoration: none;
+  white-space: nowrap;
+  &:hover { color: $accent; }
+}
+
+.page__content p.list-note,
+p.list-note { font-size: 0.8rem; color: $muted; margin-top: 0.5em; }
+
+/* ---------- Rows: label | content ---------- */
+
+.page__content ul.rail-list,
+.archive ul.rail-list,
+ul.rail-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid $line;
+}
+
+.page__content li.rail,
+.archive li.rail,
+li.rail {
+  display: grid;
+  grid-template-columns: $rail-label 1fr;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0.8em 0;
+  border-top: 1px solid $line;
+  border-bottom: 0;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.rail__label {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: $muted;
+  font-variant-numeric: tabular-nums;
+  padding-top: 0.1em;
+}
+
+.rail__venue, .rail__date { display: block; }
+.rail__venue { color: $ink-soft; font-weight: 500; }
+
+.rail__badge {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $accent;
+}
+
+.rail__body strong { color: $ink; font-weight: 600; }
+.rail__note { font-size: 0.86rem; color: $muted; margin-top: 0.15em; }
+
+/* Publications in rows */
+li.rail.pub a.pub__title,
+li.rail.pub a.pub__title:visited {
+  font-size: 1.02rem;
+}
+
+li.rail.pub .pub__links {
+  margin-top: 0.35em;
+  line-height: 1.4;
+
+  a, a:visited {
+    display: inline-block;
+    margin-right: 1.1em;
+    font-size: 0.82rem;
+    color: $ink-soft;
+    text-decoration: none;
+  }
+  a:hover { color: $accent; text-decoration: underline; }
+}
+
+/* Presentations in rows */
+.talk__venue { font-size: 0.88rem; color: $muted; }
+.talk__venue strong { color: $ink-soft; font-weight: 600; }
+
+li.rail.talk a.talk__title,
+li.rail.talk a.talk__title:visited {
+  display: block;
+  margin-top: 0.15em;
+  font-family: $font-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: $ink;
+}
+
+/* "Show older" toggle */
+details.older {
+  margin-top: 0.4em;
+
+  summary {
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: $muted;
+    padding: 0.5em 0 0.5em $rail-label;
+    padding-left: calc(#{$rail-label} + 1.25rem);
+    list-style: none;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary:after { content: " \2193"; }
+  &[open] summary:after { content: " \2191"; }
+  &[open] summary { color: $ink-soft; }
+}
+
+@media (max-width: 37.5em) {
+  .page__content li.rail,
+  .archive li.rail,
+  li.rail { grid-template-columns: 1fr; gap: 0.15rem; }
+  .rail__label { display: flex; gap: 0.8em; align-items: baseline; }
+  .rail__badge { margin-top: 0; }
+  details.older summary { padding-left: 0; }
+}
+
+/* Research page: figures full width above the text in the single column */
+@media (min-width: 64em) {
+  .topic { grid-template-columns: 1fr; }
+}
+
+/* Navigation: CV as a small outlined button */
+.greedy-nav .visible-links a[href$="/cv/"] {
+  margin-left: 0.4rem;
+  padding: 0.2em 0.85em;
+  border: 1px solid $line;
+  border-radius: 999px;
+  background: #fff;
+  &:before { display: none; }
+  &:hover { border-color: $accent; }
+}
+
+/* Footer */
+.footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem 1.5rem;
+  max-width: $column;
+  margin: 0 auto;
+}
+
+.page__footer footer { max-width: none; }
+
+ul.footer-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.1rem;
+  margin: 0;
+  padding: 0;
+  font-size: 0.85rem;
+
+  a, a:visited { color: $ink-soft; text-decoration: none; }
+  a:hover { color: $accent; }
+}
+
+.page__footer-copyright { font-size: 0.82rem; }
+
+/* Single column: text first, then its figures */
+.topic .topic__body { order: -1; }

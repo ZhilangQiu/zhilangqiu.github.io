@@ -2,7 +2,7 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
-author_profile: true
+author_profile: false
 ---
 
 {% include base_path %}
@@ -18,7 +18,7 @@ author_profile: true
 <section class="pub-year">
   <h2 class="pub-year__label">{{ g.name }}</h2>
   <ul class="pub-list">
-    {% for post in g.items %}{% include pub-entry.html %}{% endfor %}
+    {% for post in g.items %}{% include pub-entry.html hide_year=true %}{% endfor %}
   </ul>
 </section>
 {% endfor %}
