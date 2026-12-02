@@ -19,7 +19,7 @@ redirect_from:
     <h1 class="hero__name">Zhilang Qiu <span class="hero__cjk" lang="zh-Hans">丘志浪</span></h1>
     <p class="hero__pron">Pronounced <i>JUR-lahng CHYOH</i></p>
     <p class="hero__role">Postdoctoral Research Fellow &middot; McLean Hospital / Harvard Medical School</p>
-    <p class="hero__lead">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, with a current focus on glymphatic imaging.</p>
+    <p class="hero__lead">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, with a current focus on <span class="hero__em">glymphatic imaging</span>.</p>
     <p class="hero__sub">I work in the Laboratory for High-Field Imaging and Translational Neuroscience and the Advanced MRI/MRS Core at McLean Hospital, Belmont, MA.</p>
     <ul class="hero__links">
       <li><a href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Scholar</a></li>
