@@ -3,6 +3,7 @@ permalink: /
 title: "Zhilang Qiu"
 seo_title: "Zhilang Qiu | MR Researcher"
 excerpt: "Postdoctoral Research Fellow, McLean Hospital / Harvard Medical School"
+description: "Zhilang Qiu, MR researcher at McLean Hospital / Harvard Medical School. I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, with a current focus on glymphatic imaging."
 author_profile: false
 hide_title: true
 redirect_from: 
@@ -65,6 +66,14 @@ redirect_from:
 <ul class="rail-list talk-list">
   {% for post in talks limit: 5 %}{% include talk-entry.html %}{% endfor %}
 </ul>
+{% if talks.size > 5 %}
+<details class="older">
+  <summary>Show older presentations</summary>
+  <ul class="rail-list talk-list">
+    {% for post in talks offset: 5 %}{% include talk-entry.html %}{% endfor %}
+  </ul>
+</details>
+{% endif %}
 </section>
 
 <section class="home-section">
