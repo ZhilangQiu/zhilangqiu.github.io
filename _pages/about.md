@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "Zhilang Qiu"
-seo_title: "Zhilang Qiu · MRI Researcher"
+seo_title: "Zhilang Qiu | MR Researcher"
 excerpt: "Postdoctoral Research Fellow, McLean Hospital / Harvard Medical School"
 author_profile: false
 hide_title: true
