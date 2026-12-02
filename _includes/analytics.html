@@ -5,6 +5,10 @@
   {% include /analytics-providers/google.html %}
 {% when "google-universal" %}
   {% include /analytics-providers/google-universal.html %}
+{% when "cloudflare" %}
+  {% if site.analytics.cloudflare_token != "" and jekyll.environment == "production" %}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.analytics.cloudflare_token }}"}'></script>
+  {% endif %}
 {% when "custom" %}
   {% include /analytics-providers/custom.html %}
 {% endcase %}
