@@ -742,3 +742,28 @@ p.topic__links { font-size: 0.85rem; color: $muted; }
   .page__content ul.timeline li { flex-wrap: nowrap; }
   ul.timeline li > div { flex: 1 1 auto; min-width: 0; }
 }
+
+/* Focus statement: typographic, no box or accent bar */
+.focus {
+  background: none;
+  border: 0;
+  border-top: 1px solid $line;
+  border-bottom: 1px solid $line;
+  border-radius: 0;
+  padding: 1.15rem 0 1.25rem;
+  margin: 1.5em 0 1.3em;
+}
+
+.focus__label {
+  color: $muted;
+  letter-spacing: 0.1em;
+}
+
+.page__content p.focus__text,
+.archive p.focus__text,
+p.focus__text {
+  font-size: 1.32rem;
+  line-height: 1.5;
+  font-weight: 500;
+  color: $ink;
+}
