@@ -9,9 +9,9 @@ author_profile: false
 
 {% include base_path %}
 
-<p class="page__lead">Conference presentations at the ISMRM &amp; ISMRT Annual Meeting and workshops.</p>
+<p class="page__lead">Oral, power pitch, and poster presentations at ISMRM meetings and workshops, and at Harvard / Mass General Brigham research days.</p>
 
 {% assign talks = site.talks | sort: "date" | reverse %}
-<ul class="talk-list">
+<ul class="rail-list talk-list">
   {% for post in talks %}{% include talk-entry.html %}{% endfor %}
 </ul>

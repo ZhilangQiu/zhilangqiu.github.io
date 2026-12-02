@@ -1,0 +1,138 @@
+# Conference papers and abstracts, newest first (source: owner's CV, Jul 2026).
+# venue_short: left-column label; where: full proceedings reference; type: Oral / Power Pitch (optional)
+- year: 2026
+  venue_short: ISMRM
+  type: Power Pitch
+  authors: "Qiu Z, Wang C, Weerasekera A, Ameer M, Stein A, Öngür D, Du F"
+  title: "Glymphatic Dysfunction and Lifespan Trajectories Across Neuropsychiatric Disorders Revealed by DTI-ALPS"
+  where: "ISMRM-ISMRT Annual Meeting, Cape Town, South Africa, 2026. Program #551-03-006"
+- year: 2026
+  venue_short: ISMRM
+  authors: "Moinian S, Qiu Z, Chen Y, Ma D"
+  title: "Efficient MR fingerprinting acquisition & phase-reconstruction framework for quantitative fat–water relaxometry in the breast"
+  where: "ISMRM-ISMRT Annual Meeting, Cape Town, South Africa, 2026. Program #462-06-009"
+- year: 2026
+  venue_short: ISMRM
+  authors: "Gong C, Li P, Qiu Z, Zhou Y, Liang D, Wang K, Hu Y, Wang H"
+  title: "Discriminability-Aware Optimization for Magnetic Resonance Fingerprinting Sequence Design"
+  where: "ISMRM-ISMRT Annual Meeting, Cape Town, South Africa, 2026. Program #666-02-001"
+- year: 2024
+  venue_short: ISMRM
+  type: Oral
+  authors: "Qiu Z, Hu S, Zhao W, Sakaie K, Szczepankiewicz F, Sun JE, Griswold MA, Jones DK, Ma D"
+  title: "Modeling Phase Errors for Robust and Efficient Multidimensional MR Fingerprinting for Simultaneous Relaxation and Diffusion Mapping"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2024, p. 0627"
+- year: 2024
+  venue_short: ISMRM
+  type: Power Pitch
+  authors: "Hu S, Qiu Z, Zhu Y, McGivney D, Ma D"
+  title: "Optimizing MR Fingerprinting Pulse Sequences for Neonates and Across Age Ranges"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2024, p. 0569"
+- year: 2023
+  venue_short: ISMRM
+  type: Oral
+  authors: "Qiu Z, Hu S, Zhao W, Sakaie K, Griswold MA, Jones DK, Ma D"
+  title: "Simultaneous Quantification of Relaxation and Diffusion using MR Fingerprinting with Self-Calibrated Subspace Reconstruction"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 7528"
+- year: 2023
+  venue_short: ISMRM
+  authors: "Qiu Z, Hu S, Zhao W, Sakaie K, Griswold MA, Jones DK, Ma D"
+  title: "Self-Calibrated Subspace Reconstruction using Temporally Local Matrix Completion for Multidimensional MR Fingerprinting"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 8186"
+- year: 2023
+  venue_short: ISMRM
+  type: Power Pitch
+  authors: "Jia S, Zou L, Qiu Z, Ye Y, Wang H, Zou C, Li Y, Xu J, Liu X, Zheng H, Liang D"
+  title: "Nine-Fold Acceleration of Multi-Parametric Imaging of The Brain Through Joint Sparsity Regularized Wave-SPIRiT Reconstruction"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 1102"
+- year: 2023
+  venue_short: ISMRM
+  authors: "Hu S, McGivney D, Qiu Z, Ma D"
+  title: "Characterizing Artifacts in Multi-Dimensional MR Fingerprinting with High Efficiency for Sequence Optimization: Systematic Error Index"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 2219"
+- year: 2023
+  venue_short: ISMRM
+  authors: "Liu C, Cui ZX, Jia S, Qiu Z, Liu X, Zheng H, Liang D, Wang H"
+  title: "Accurate Estimation of Background Phase in Virtual Conjugate Coil Expansion Combined with Wave Encoding"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 3879"
+- year: 2023
+  venue_short: ISMRM
+  authors: "Liu C, Cui ZX, Jia S, Qiu Z, Liu X, Zheng H, Liang D, Wang H"
+  title: "Accurate Estimation of Background Phase in Virtual Conjugate Coil Expansion Combined with Wave Encoding"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2023, p. 125"
+- year: 2022
+  venue_short: ISMRM
+  authors: "Liu C, Cui ZX, Qiu Z, Li H, Guo Y, Cao C, Liu X, Zheng H, Liang D, Wang H"
+  title: "Accelerated VCC-Wave MR Imaging Using Deep Generative Models"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2022, p. 4312"
+- year: 2022
+  venue_short: ISMRM
+  authors: "Wang H, Ye Y, Liu C, Lv J, Qiu Z, Liu X, Xu J, Liang D, Zheng H"
+  title: "Highly Accelerated Multiple Parametric MR Imaging with Wave-CAIPI and MULTIPLEX"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2022, p. 4979"
+- year: 2022
+  venue_short: ISMRM
+  authors: "Cui ZX, Jia S, Qiu Z, Zhu Q, Liu Y, Cheng J, Ying L, Zhu Y, Liang D"
+  title: "k-Space Interpolation for Accelerated MRI Using Deep Generative Models"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2022, p. 4334"
+- year: 2021
+  venue_short: ISMRM
+  authors: "Qiu Z, Jia S, Su S, Zhu Y, Liu X, Zheng H, Wang H, Liang D"
+  title: "VCC-Wave for Improved Parallel MRI of High Resolution and High Bandwidth"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2021, p. 1159"
+- year: 2021
+  venue_short: ISMRM
+  authors: "Qiu Z, Jia S, Wang H, Zhang L, Liu X, Zheng H, Liang D"
+  title: "Reduced Field of View Parallel Imaging with Wave Encoded k-Space Trajectory"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2021, p. 1154"
+- year: 2021
+  venue_short: ISMRM
+  authors: "Jia S, Qiu Z, Zhang L, Wang H, Liu X, Zheng H, Liang D"
+  title: "Resolving fold-over artefacts for Reduced Field-of-View Parallel Imaging with Cartesian Sampling"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2021, p. 1164"
+- year: 2021
+  venue_short: ISMRM
+  authors: "Shi C, Liang D, Qiu Z, Liu X, Zhu Y, Wang H"
+  title: "In Vivo Susceptibility-based Positive Contrast Imaging of MR Compatible Metallic Devices Based on Modified Slab-Selective 3D SPACE Sequence"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2021, p. 856"
+- year: 2020
+  venue_short: IEEE EMBC
+  authors: "Wang H, Cai F, Shi C, Cheng J, Su S, Qiu Z, Xie G, Chen H, Liu X, Liang D"
+  title: "Positive Contrast Susceptibility MR Imaging Using GPU-based Primal-Dual Algorithm"
+  where: "42nd Annual International Conference of the IEEE EMBS (EMBC), 2020, pp. 1485–1488"
+- year: 2020
+  venue_short: ISMRM
+  authors: "Qiu Z, Jia S, Su S, Zhu Y, Zheng H, Ying L, Wang H, Liang D"
+  title: "Wave-CAIPI Highly Accelerated Whole-Brain Intracranial Vessel Wall Imaging"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2020, p. 2133"
+- year: 2020
+  venue_short: ISMRM
+  type: Oral
+  authors: "Jia S, Qiu Z, Zhang L, Liu X, Zheng H, Liang D"
+  title: "Highly accelerated vessel wall imaging using CAIPIRINHA accelerated SPACE and IFR-CS"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2020, p. 1325"
+- year: 2019
+  venue_short: ISMRM
+  authors: "Qiu Z, Jia S, Wang H, Liu X, Zheng H, Liang D"
+  title: "Wave-CAIPI Accelerated Whole Brain Structure Imaging Using Three-Dimensional T1 Weighted SPACE Sequence"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2019, p. 4585"
+- year: 2019
+  venue_short: IEEE ISBI
+  authors: "Wang H, Qiu Z, Su S, Ying L, Liang D"
+  title: "Fast Calculation Method of g-Factor for Wave-CAIPI Imaging"
+  where: "IEEE 16th International Symposium on Biomedical Imaging (ISBI), 2019, pp. 1656–1659"
+- year: 2019
+  venue_short: ISMRM
+  authors: "Su S, Liang D, Qiu Z, Shi C, Liu X, Zheng H, Wang H"
+  title: "Accelerating Three-Dimension Balanced Steady-State Free Precession Imaging with Modified Wave-CAIPI Technique"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2019, p. 2056"
+- year: 2019
+  venue_short: IEEE EMBC
+  authors: "Wang H, Cheng J, Jia S, Qiu Z, Shi C, Zou L, Su S, Chang Y, Zhu Y, Ying L, Liang D"
+  title: "Accelerating MR imaging via deep Chambolle-Pock network"
+  where: "41st Annual International Conference of the IEEE EMBS (EMBC), 2019, pp. 6818–6821"
+- year: 2018
+  venue_short: ISMRM
+  authors: "Qiu Z, Wang H, Ying L, Liu X, Liang D"
+  title: "Parameter Optimization of Wave-CAIPI Based on Theoretical Analysis"
+  where: "Proc. Intl. Soc. Mag. Reson. Med. 2018, p. 3506"

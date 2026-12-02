@@ -1,0 +1,16 @@
+{% comment %} Conference papers/abstracts. `group=true` groups by year with year headings. {% endcomment %}
+{% if include.group %}
+  {% assign groups = site.data.abstracts | group_by: "year" | sort: "name" | reverse %}
+  {% for g in groups %}
+  <section class="pub-year">
+    <h3 class="pub-year__label">{{ g.name }}</h3>
+    <ul class="rail-list pub-list">
+      {% for a in g.items %}{% include abstract-entry.html hide_year=true %}{% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+{% else %}
+  <ul class="rail-list pub-list">
+    {% for a in site.data.abstracts %}{% include abstract-entry.html %}{% endfor %}
+  </ul>
+{% endif %}

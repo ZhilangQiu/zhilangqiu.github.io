@@ -51,12 +51,16 @@ Experience
 Publications
 ======
 {% assign pubs = site.publications | sort: "date" | reverse %}
-<ul class="pub-list">{% for post in pubs %}{% include pub-entry.html %}{% endfor %}</ul>
+<ul class="rail-list pub-list">{% for post in pubs %}{% include pub-entry.html %}{% endfor %}</ul>
 
-Talks & Presentations
+Conference Papers & Abstracts
+======
+{% include abstracts-list.html %}
+
+Presentations
 ======
 {% assign talks = site.talks | sort: "date" | reverse %}
-<ul class="talk-list">{% for post in talks %}{% include talk-entry.html %}{% endfor %}</ul>
+<ul class="rail-list talk-list">{% for post in talks %}{% include talk-entry.html %}{% endfor %}</ul>
 
 Awards & Honors
 ======
