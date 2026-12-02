@@ -9,6 +9,14 @@
 <link rel="apple-touch-icon" sizes="180x180" href="{{ base_path }}/images/apple-touch-icon.png?v=zq1">
 <link rel="manifest" href="{{ base_path }}/images/manifest.json?v=zq1">
 <meta name="theme-color" content="#f6f8fb">
+{% assign meta_desc = page.description | default: site.description | strip_html | strip_newlines | escape_once %}
+<meta name="description" content="{{ meta_desc }}">
+<meta property="og:image" content="{{ site.url }}/images/og-card.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zhilang Qiu, MR researcher at McLean Hospital / Harvard Medical School: photo, name and research focus">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ site.url }}/images/og-card.jpg?v=1">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

@@ -43,6 +43,8 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
 
 <p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that such measurements require.</p>
 
+<p class="topic__links">Software: <a href="https://github.com/ZhilangQiu/VCC-Wave">VCC-Wave</a> (MATLAB reconstruction code for wave encoding with virtual conjugate coils, MRM 2021).</p>
+
 <section class="topic">
   <div class="topic__media">
   <figure class="topic__figure">

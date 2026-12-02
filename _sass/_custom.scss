@@ -1105,3 +1105,35 @@ p.hero__pron {
   i { font-family: $font-serif; letter-spacing: 0.02em; }
 }
 .page__content p.hero__pron + p.hero__role { margin-top: 0.15em; }
+
+/* ---------- Accessibility: skip link (visible on keyboard focus) ---------- */
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  z-index: 100;
+  padding: 0.5em 1em;
+  border-radius: 6px;
+  background: $ink;
+  color: #fff;
+  font-size: 0.9rem;
+  transition: top 0.15s;
+  &:focus { top: 1rem; color: #fff; text-decoration: none; }
+}
+
+/* ---------- Print: clean black-on-white, web-only parts hidden ---------- */
+
+@media print {
+  body { background: #fff; color: #000; font-size: 10pt; }
+  .masthead, .page__footer, .skip-link, .dotmap, .dotmap__legend,
+  .topic__media video, .hero__links, details.older summary,
+  .home-section__aside, p.more-link, p.jump-links, p.cv-download { display: none !important; }
+  details.older > * { display: block; }
+  #main .page, #main .archive { max-width: none; }
+  a, a:visited { color: #000; text-decoration: none; }
+  li.rail { break-inside: avoid; page-break-inside: avoid; }
+  h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
+  .hero__photo { box-shadow: none; }
+  .home-section:has(.dotmap) { display: none !important; }
+}

@@ -43,7 +43,7 @@
 
 <meta property="og:locale" content="{{ site.locale | default: "en" }}">
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once }}">
+<meta property="og:title" content="{{ seo_title | default: site.title }}">
 
 {% if seo_url %}
   <link rel="canonical" href="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
@@ -114,14 +114,34 @@
   </script>
 {% endif %}
 
-{% if site.social %}
+{% if page.url == "/" %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": {{ site.author.name | jsonify }},
+      "alternateName": "丘志浪",
+      "url": {{ site.url | jsonify }},
+      "image": {{ site.author.avatar | prepend: "/images/" | prepend: site.url | jsonify }},
+      "jobTitle": "Postdoctoral Research Fellow",
+      "worksFor": [
+        {"@type": "Organization", "name": "McLean Hospital", "url": "https://www.mcleanhospital.org"},
+        {"@type": "Organization", "name": "Harvard Medical School", "url": "https://hms.harvard.edu"}
+      ],
+      "alumniOf": [
+        {"@type": "Organization", "name": "Case Western Reserve University"},
+        {"@type": "Organization", "name": "University of Chinese Academy of Sciences"},
+        {"@type": "Organization", "name": "Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences"},
+        {"@type": "Organization", "name": "Southern Medical University"}
+      ],
+      "knowsAbout": ["MRI pulse sequence design", "MR image reconstruction", "MR spectroscopy", "Glymphatic imaging", "MR fingerprinting", "Parallel imaging"],
+      "sameAs": [
+        {{ site.author.googlescholar | jsonify }},
+        {{ site.author.pubmed | jsonify }},
+        {{ "https://www.linkedin.com/in/" | append: site.author.linkedin | jsonify }},
+        {{ "https://github.com/" | append: site.author.github | jsonify }},
+        {{ site.author.researchgate | jsonify }}
+      ]
     }
   </script>
 {% endif %}
