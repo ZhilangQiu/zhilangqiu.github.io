@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "Zhilang Qiu"
+seo_title: "Zhilang Qiu | Postdoctoral Research Fellow — McLean Hospital / Harvard Medical School"
 excerpt: "Postdoctoral Research Fellow, McLean Hospital / Harvard Medical School"
 author_profile: false
 hide_title: true
@@ -15,6 +16,7 @@ redirect_from:
   <img class="hero__photo" src="{{ base_path }}/images/{{ site.author.avatar }}" alt="Portrait of Zhilang Qiu">
   <div class="hero__text">
     <h1 class="hero__name">Zhilang Qiu <span class="hero__cjk" lang="zh-Hans">丘志浪</span></h1>
+    <p class="hero__pron">Pronounced <i>JUR-lahng CHYOH</i></p>
     <p class="hero__role">Postdoctoral Research Fellow &middot; McLean Hospital / Harvard Medical School</p>
     <p class="hero__lead">I design MRI pulse sequences and image reconstruction methods to measure subtle physiological signals in the brain, with a current focus on glymphatic imaging.</p>
     <p class="hero__sub">I work in the Laboratory for High-Field Imaging and Translational Neuroscience and the Advanced MRI/MRS Core at McLean Hospital, Belmont, MA.</p>

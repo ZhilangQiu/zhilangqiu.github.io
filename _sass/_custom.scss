@@ -1096,3 +1096,12 @@ li.rail.abstract span.pub__title {
   font-size: 0.9rem;
   i { color: $accent; margin-right: 0.3em; }
 }
+
+.page__content p.hero__pron,
+p.hero__pron {
+  font-size: 0.82rem;
+  color: $muted;
+  margin: 0.15em 0 0;
+  i { font-family: $font-serif; letter-spacing: 0.02em; }
+}
+.page__content p.hero__pron + p.hero__role { margin-top: 0.15em; }
