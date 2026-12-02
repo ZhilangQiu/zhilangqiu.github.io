@@ -4,7 +4,7 @@ collection: talks
 type: "Poster"
 permalink: /talks/2026-03-01-ismrm-workshop-fluids-dti-alps
 venue: "ISMRM Workshop on Fluids, Flows, and Clearance in the Brain"
-date: 2026-03-01
+date: 2026-03-17
 location: "Orange, CT, USA"
 ---
 
