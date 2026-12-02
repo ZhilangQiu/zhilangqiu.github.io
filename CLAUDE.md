@@ -31,6 +31,8 @@ fork of Minimal Mistakes) and deployed by GitHub Pages from `master`.
 - `paperurl`: prefer `https://doi.org/<DOI>`. Only add a DOI confirmed by the
   publisher, PubMed, or another primary record; never infer one from a
   pattern. If only the publisher page is confirmed, link that page instead.
+- `codeurl` (optional): link to the paper's public code repository; shown as a
+  "Code" button.
 - `date`: the first-published (online) date when known.
 - If you remove or rename an entry, add the old permalink to `redirect_from`
   on the surviving entry so existing links keep working.
