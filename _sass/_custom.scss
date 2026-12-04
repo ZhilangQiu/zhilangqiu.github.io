@@ -796,18 +796,6 @@ $rail-label: 9.75rem;
     border-bottom: 0;
     padding-bottom: 0;
   }
-  h1:after, h2:after {
-    content: "";
-    display: block;
-    width: 28px;
-    height: 2px;
-    margin-top: 0.45em;
-    background: $accent;
-  }
-  h2.pub-year__label:after,
-  h2.topic__title:after,
-  h1.page__title:after,
-  h1.hero__name:after { display: none; }
 }
 
 /* ---------- Home: name-card header ---------- */
