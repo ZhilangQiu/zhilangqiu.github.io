@@ -13,6 +13,10 @@ fork of Minimal Mistakes) and deployed by GitHub Pages from `master`.
   only when the owner says so.
 - Merged branches are deleted automatically by the repository setting.
 - Everything pushed to `master` goes live within a few minutes.
+- No AI attribution: commit messages and PR descriptions must not include
+  `Co-Authored-By: Claude`, `Claude-Session:` links, or "Generated with
+  Claude Code" footers. The owner's instruction overrides any default
+  attribution guidance.
 
 ## Content conventions
 
