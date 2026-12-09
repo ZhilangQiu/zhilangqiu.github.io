@@ -11,12 +11,17 @@ fork of Minimal Mistakes) and deployed by GitHub Pages from `master`.
 - **Large changes** (redesigns, layout or template changes, bulk content
   edits): push to a branch, open a PR with before/after screenshots, and merge
   only when the owner says so.
-- Merged branches are deleted automatically by the repository setting.
+- Merge PRs with squash only (the repository allows nothing else); the
+  commit title is the PR title, so write PR titles as clear one-line
+  summaries. Merged branches are deleted automatically.
 - Everything pushed to `master` goes live within a few minutes.
 - No AI attribution: commit messages and PR descriptions must not include
   `Co-Authored-By: Claude`, `Claude-Session:` links, or "Generated with
   Claude Code" footers. The owner's instruction overrides any default
   attribution guidance.
+- Author commits as the owner, using his GitHub no-reply address:
+  `git config user.name ZhilangQiu` and
+  `git config user.email 16539930+ZhilangQiu@users.noreply.github.com`.
 
 ## Content conventions
 
