@@ -74,11 +74,11 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   <div class="topic__body">
     <div class="card__kicker">Postdoc &middot; Case Western Reserve University</div>
     <h2 class="topic__title">Spatiotemporal encoding for quantitative MRI</h2>
-    <p>As a postdoc I moved the encoding effort into time. In MR fingerprinting, a varying acquisition makes each tissue's signal evolution a fingerprint of its physical properties. The work ran from acquisition to measurement:</p>
+    <p>As a postdoc I moved the encoding effort into time. In MR fingerprinting, a varying acquisition makes each tissue's signal evolution a fingerprint of its physical properties. The work ran from acquisition to measurement, using data where the physics model falls short and the model where it holds:</p>
     <ul class="findings">
-      <li><strong>Subspace reconstruction:</strong> heavily undersampled spiral data are recovered in a low-dimensional temporal subspace, combining a physics-based model (simulated signal evolutions) with data-driven, self-calibrated estimation.</li>
-      <li><strong>Quantification:</strong> dictionary matching turns the reconstructed signal evolutions into parameter maps.</li>
-      <li><strong>Measured maps:</strong> in multidimensional MRF, T1, T2, and diffusion (ADC) maps come jointly from a single scan, with motion-induced phase errors modelled explicitly so that no pulsation gating is needed.</li>
+      <li><strong>Reconstruction:</strong> heavily undersampled spiral data are reconstructed in a low-dimensional temporal subspace, with data-driven steps handling what the signal model does not capture, such as motion.</li>
+      <li><strong>Quantification:</strong> the cleaned signal evolutions are then matched to a physics-based dictionary to produce parameter maps.</li>
+      <li><strong>Measured maps:</strong> in multidimensional MRF, T1, T2, and diffusion (ADC) maps come jointly from a single scan, with motion-induced phase errors corrected so that no pulsation gating is needed.</li>
     </ul>
     <p>A longer-term motivation is joint relaxation&ndash;diffusion quantification for diffusion microstructure imaging.</p>
     <p class="topic__links">Related: <a href="{{ base_path }}/publication/2024-mdmrf-subspace">MRM 2024</a> &middot; <a href="{{ base_path }}/publication/2024-01-01-efficient-pulse-sequence-mrf">MRM 2024 (sequence design)</a> &middot; <a href="{{ base_path }}/talks/2024-ismrm-phase-errors-mrf">ISMRM 2024</a></p>
