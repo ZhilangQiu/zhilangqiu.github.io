@@ -19,7 +19,7 @@ Research Focus
 
 I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.
 
-During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that such measurements require.
+During my PhD I developed spatial encoding for fast 3D MRI; as a postdoc, spatiotemporal encoding and subspace reconstruction for quantitative parameter mapping: the tools that such measurements require.
 
 Education
 ======
