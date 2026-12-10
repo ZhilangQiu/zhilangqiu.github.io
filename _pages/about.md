@@ -36,7 +36,7 @@ redirect_from:
 <section class="home-section">
 <h2 class="home-section__title">Research</h2>
 <p>I entered glymphatic imaging with an established marker, DTI-ALPS, applied across neuropsychiatric disorders. Such diffusion-based markers are indirect, so I am developing more direct and specific MRI measurements of glymphatic physiology, with the long-term aim of applying them in patients with neuropsychiatric disorders.</p>
-<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging, from Wave-CAIPI to multidimensional MR fingerprinting: the tools that such measurements require.</p>
+<p>During my PhD I developed spatial encoding for fast 3D MRI (Wave-CAIPI); as a postdoc, spatiotemporal encoding and subspace reconstruction for quantitative parameter mapping (multidimensional MR fingerprinting): the tools that such measurements require.</p>
 <p class="more-link"><a href="{{ base_path }}/research/">Research details &rarr;</a></p>
 </section>
 

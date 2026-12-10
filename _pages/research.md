@@ -54,7 +54,7 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
 
 <h2 class="foundation__title">Technical foundation</h2>
 
-<p>During my PhD and postdoctoral training I built experience in non-Cartesian acquisition, subspace reconstruction, and quantitative imaging: the tools that such measurements require.</p>
+<p>My training has centred on encoding efficiency: getting more information from each unit of scan time. During my PhD I worked on spatial encoding for fast 3D MRI; as a postdoc I extended this to spatiotemporal encoding, carried through to quantitative parameter maps. Subtle, dynamic physiological signals such as glymphatic flow demand both.</p>
 
 <p class="topic__links">Software: <a href="https://github.com/ZhilangQiu/VCC-Wave">VCC-Wave</a> (MATLAB reconstruction code for wave encoding with virtual conjugate coils, MRM 2021).</p>
 
@@ -73,9 +73,14 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   </div>
   <div class="topic__body">
     <div class="card__kicker">Postdoc &middot; Case Western Reserve University</div>
-    <h2 class="topic__title">Multidimensional MR fingerprinting</h2>
-    <p>Building on efficient spiral spatial encoding, I moved the encoding effort into the temporal dimension: multidimensional MRF that estimates T1, T2, and diffusion jointly from a single acquisition.</p>
-    <p>Key pieces were explicit modeling of motion-induced phase errors in the MRF signal model, and self-calibrated subspace reconstruction for heavily undersampled data. A longer-term motivation is joint relaxation&ndash;diffusion quantification for diffusion microstructure imaging.</p>
+    <h2 class="topic__title">Spatiotemporal encoding for quantitative MRI</h2>
+    <p>As a postdoc I moved the encoding effort into time. In MR fingerprinting, a varying acquisition makes each tissue's signal evolution a fingerprint of its physical properties. The work ran from acquisition to measurement:</p>
+    <ul class="findings">
+      <li><strong>Subspace reconstruction:</strong> heavily undersampled spiral data are recovered in a low-dimensional temporal subspace, combining a physics-based model (simulated signal evolutions) with data-driven, self-calibrated estimation.</li>
+      <li><strong>Quantification:</strong> dictionary matching turns the reconstructed signal evolutions into parameter maps.</li>
+      <li><strong>Measured maps:</strong> in multidimensional MRF, T1, T2, and diffusion (ADC) maps come jointly from a single scan, with motion-induced phase errors modelled explicitly so that no pulsation gating is needed.</li>
+    </ul>
+    <p>A longer-term motivation is joint relaxation&ndash;diffusion quantification for diffusion microstructure imaging.</p>
     <p class="topic__links">Related: <a href="{{ base_path }}/publication/2024-mdmrf-subspace">MRM 2024</a> &middot; <a href="{{ base_path }}/publication/2024-01-01-efficient-pulse-sequence-mrf">MRM 2024 (sequence design)</a> &middot; <a href="{{ base_path }}/talks/2024-ismrm-phase-errors-mrf">ISMRM 2024</a></p>
   </div>
 </section>
@@ -95,9 +100,15 @@ I entered glymphatic imaging with an established marker, DTI-ALPS, applied acros
   </div>
   <div class="topic__body">
     <div class="card__kicker">PhD &middot; SIAT, Chinese Academy of Sciences</div>
-    <h2 class="topic__title">Spatial encoding efficiency: Wave-CAIPI</h2>
-    <p>Gradient encoding is fast compared with encoding by repeated RF excitations. Wave-CAIPI exploits this by adding sinusoidal gradients during the readout and pairing them with multi-channel receive arrays, spreading aliasing so that parallel imaging stays well conditioned at high acceleration.</p>
-    <p>I worked on wave-gradient parameter optimization, wave encoding with virtual conjugate coils, aliasing-free reduced field-of-view imaging, and wave-encoded bSSFP, with applications such as high-resolution vessel wall imaging.</p>
+    <h2 class="topic__title">Fast 3D MRI through efficient spatial encoding</h2>
+    <p>My PhD asked how far spatial encoding can be pushed, building up in layers:</p>
+    <ul class="findings">
+      <li><strong>3D over 2D:</strong> volumetric imaging gives higher SNR efficiency and isotropic resolution, and a second phase-encoding dimension in which to distribute undersampling.</li>
+      <li><strong>Efficient non-Cartesian sampling:</strong> Wave-CAIPI adds sinusoidal gradients during the readout, turning each line into a corkscrew at no extra scan time.</li>
+      <li><strong>Coil sensitivity:</strong> paired with multi-channel arrays, wave encoding spreads aliasing in all three dimensions, keeping parallel imaging well conditioned at high acceleration; I optimized the wave-gradient parameters for this.</li>
+      <li><strong>Prior knowledge:</strong> VCC-Wave adds a smooth-phase prior through virtual conjugate coils, gaining encoding power without acquiring more data.</li>
+    </ul>
+    <p>I also applied wave encoding to aliasing-free reduced field-of-view imaging and to bSSFP, with applications such as high-resolution vessel wall imaging.</p>
     <p class="topic__links">Related: <a href="{{ base_path }}/publication/2020-wave-caipi-optimization">MRM 2020</a> &middot; <a href="{{ base_path }}/publication/2021-vcc-wave">MRM 2021</a> &middot; <a href="{{ base_path }}/publication/2021-01-01-bssfp-wave-caipi-ieee">IEEE TMI 2021</a> &middot; <a href="{{ base_path }}/publication/2022-aliasing-free-rfov">MRM 2022</a></p>
   </div>
 </section>
