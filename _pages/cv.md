@@ -26,12 +26,14 @@ Education
 * **Doctor of Philosophy** <span class="cv-date">09/2015 – 06/2021</span>
   * University of Chinese Academy of Sciences, Beijing, China
   * Major: Pattern Recognition and Intelligent Systems
+  * Research area: Magnetic Resonance Imaging
   * Dissertation: *Fast Three-Dimensional Magnetic Resonance Imaging*
   * Research conducted at the Paul C. Lauterbur Research Centre for Biomedical Imaging, Shenzhen Institutes of Advanced Technology (SIAT), Chinese Academy of Sciences
 
 * **Bachelor of Engineering** <span class="cv-date">09/2011 – 06/2015</span>
   * Southern Medical University, Guangzhou, China
   * Major: Biomedical Engineering
+  * Concentration: Medical Physics
   * Ranked 2nd out of 330 students in Biomedical Engineering
 
 Experience
