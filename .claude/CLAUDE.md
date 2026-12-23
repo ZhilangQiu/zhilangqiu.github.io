@@ -15,6 +15,9 @@ fork of Minimal Mistakes) and deployed by GitHub Pages from `master`.
   commit title is the PR title, so write PR titles as clear one-line
   summaries. Merged branches are deleted automatically.
 - Everything pushed to `master` goes live within a few minutes.
+- All GitHub records (commit messages, PR titles and descriptions, comments,
+  reviews) are written in English; conversation with the owner may be in
+  Chinese.
 - No AI attribution: commit messages and PR descriptions must not include
   `Co-Authored-By: Claude`, `Claude-Session:` links, or "Generated with
   Claude Code" footers. The owner's instruction overrides any default
